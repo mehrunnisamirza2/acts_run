@@ -1,0 +1,3664 @@
+{
+  "acts-geometry-hierarchy-map": {
+    "format-version": 0,
+    "value-identifier": "digitization-configuration"
+  },
+  "entries": [
+    {"volume": 4, "layer": 2, "extra": 1,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.007217, "type": "Gauss" },
+          { "index": 1, "stddev": 0.014434, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 2, "extra": 2,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.028868, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 2, "extra": 3,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 2, "extra": 4,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 2, "extra": 5,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 2, "extra": 6,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 2, "extra": 7,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 2, "extra": 8,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 2, "extra": 9,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 2, "extra": 10,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 2, "extra": 11,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 2, "extra": 12,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 2, "extra": 13,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 2, "extra": 14,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 2, "extra": 15,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 4, "extra": 1,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.007217, "type": "Gauss" },
+          { "index": 1, "stddev": 0.014434, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 4, "extra": 2,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.028868, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 4, "extra": 3,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 4, "extra": 4,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 4, "extra": 5,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 4, "extra": 6,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 4, "extra": 7,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 4, "extra": 8,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 4, "extra": 9,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 4, "extra": 10,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 4, "extra": 11,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 4, "extra": 12,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 4, "extra": 13,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 4, "extra": 14,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 4, "extra": 15,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 6, "extra": 1,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.007217, "type": "Gauss" },
+          { "index": 1, "stddev": 0.014434, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 6, "extra": 2,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.028868, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 6, "extra": 3,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 6, "extra": 4,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 6, "extra": 5,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 6, "extra": 6,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 6, "extra": 7,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 6, "extra": 8,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 6, "extra": 9,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 6, "extra": 10,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 6, "extra": 11,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 6, "extra": 12,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 6, "extra": 13,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 6, "extra": 14,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 6, "extra": 15,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 8, "extra": 1,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.007217, "type": "Gauss" },
+          { "index": 1, "stddev": 0.014434, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 8, "extra": 2,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.028868, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 8, "extra": 3,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 8, "extra": 4,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 8, "extra": 5,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 8, "extra": 6,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 8, "extra": 7,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 8, "extra": 8,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 8, "extra": 9,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 8, "extra": 10,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 8, "extra": 11,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 8, "extra": 12,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 8, "extra": 13,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 8, "extra": 14,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 8, "extra": 15,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 10, "extra": 1,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.007217, "type": "Gauss" },
+          { "index": 1, "stddev": 0.014434, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 10, "extra": 2,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.028868, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 10, "extra": 3,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 10, "extra": 4,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 10, "extra": 5,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 10, "extra": 6,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 10, "extra": 7,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 10, "extra": 8,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 10, "extra": 9,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 10, "extra": 10,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 10, "extra": 11,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 10, "extra": 12,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 10, "extra": 13,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 10, "extra": 14,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 10, "extra": 15,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 12, "extra": 1,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.007217, "type": "Gauss" },
+          { "index": 1, "stddev": 0.014434, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 12, "extra": 2,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.028868, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 12, "extra": 3,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 12, "extra": 4,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 12, "extra": 5,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 12, "extra": 6,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 12, "extra": 7,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 12, "extra": 8,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 12, "extra": 9,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 12, "extra": 10,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 12, "extra": 11,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 12, "extra": 12,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 12, "extra": 13,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 12, "extra": 14,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 4, "layer": 12, "extra": 15,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 7, "layer": 2, "extra": 1,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.007217, "type": "Gauss" },
+          { "index": 1, "stddev": 0.014434, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 7, "layer": 2, "extra": 2,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.028868, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 7, "layer": 2, "extra": 3,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 7, "layer": 2, "extra": 4,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 7, "layer": 2, "extra": 5,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 7, "layer": 2, "extra": 6,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 7, "layer": 2, "extra": 7,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 7, "layer": 2, "extra": 8,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 7, "layer": 2, "extra": 9,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 7, "layer": 2, "extra": 10,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 7, "layer": 2, "extra": 11,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 7, "layer": 2, "extra": 12,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 7, "layer": 2, "extra": 13,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 7, "layer": 4, "extra": 1,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.007217, "type": "Gauss" },
+          { "index": 1, "stddev": 0.014434, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 7, "layer": 4, "extra": 2,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.028868, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 7, "layer": 4, "extra": 3,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 7, "layer": 4, "extra": 4,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 7, "layer": 4, "extra": 5,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 7, "layer": 4, "extra": 6,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 7, "layer": 4, "extra": 7,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 7, "layer": 4, "extra": 8,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 7, "layer": 4, "extra": 9,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 7, "layer": 4, "extra": 10,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 7, "layer": 4, "extra": 11,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 7, "layer": 6, "extra": 1,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.007217, "type": "Gauss" },
+          { "index": 1, "stddev": 0.014434, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 7, "layer": 6, "extra": 2,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.028868, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 7, "layer": 6, "extra": 3,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 7, "layer": 6, "extra": 4,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 7, "layer": 6, "extra": 5,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 7, "layer": 6, "extra": 6,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 7, "layer": 6, "extra": 7,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 7, "layer": 6, "extra": 8,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 7, "layer": 6, "extra": 9,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 2, "extra": 1,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.007217, "type": "Gauss" },
+          { "index": 1, "stddev": 0.014434, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 2, "extra": 2,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.028868, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 2, "extra": 3,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 2, "extra": 4,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 2, "extra": 5,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 2, "extra": 6,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 2, "extra": 7,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 2, "extra": 8,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 2, "extra": 9,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 2, "extra": 10,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 2, "extra": 11,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 2, "extra": 12,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 2, "extra": 13,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 2, "extra": 14,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 2, "extra": 15,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 2, "extra": 16,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 4, "extra": 1,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.007217, "type": "Gauss" },
+          { "index": 1, "stddev": 0.014434, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 4, "extra": 2,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.028868, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 4, "extra": 3,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 4, "extra": 4,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 4, "extra": 5,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 4, "extra": 6,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 4, "extra": 7,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 4, "extra": 8,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 4, "extra": 9,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 4, "extra": 10,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 4, "extra": 11,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 4, "extra": 12,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 4, "extra": 13,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 4, "extra": 14,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 4, "extra": 15,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 4, "extra": 16,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 6, "extra": 1,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.007217, "type": "Gauss" },
+          { "index": 1, "stddev": 0.014434, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 6, "extra": 2,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.028868, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 6, "extra": 3,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 6, "extra": 4,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 6, "extra": 5,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 6, "extra": 6,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 6, "extra": 7,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 6, "extra": 8,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 6, "extra": 9,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 6, "extra": 10,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 6, "extra": 11,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 6, "extra": 12,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 6, "extra": 13,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 6, "extra": 14,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 6, "extra": 15,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 6, "extra": 16,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 8, "extra": 1,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.007217, "type": "Gauss" },
+          { "index": 1, "stddev": 0.014434, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 8, "extra": 2,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.028868, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 8, "extra": 3,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 8, "extra": 4,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 8, "extra": 5,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 8, "extra": 6,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 8, "extra": 7,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 8, "extra": 8,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 8, "extra": 9,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 8, "extra": 10,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 8, "extra": 11,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 8, "extra": 12,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 8, "extra": 13,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 8, "extra": 14,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 8, "extra": 15,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 8, "extra": 16,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 10, "extra": 1,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.007217, "type": "Gauss" },
+          { "index": 1, "stddev": 0.014434, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 10, "extra": 2,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.028868, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 10, "extra": 3,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 10, "extra": 4,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 10, "extra": 5,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 10, "extra": 6,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 10, "extra": 7,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 10, "extra": 8,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 10, "extra": 9,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 10, "extra": 10,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 10, "extra": 11,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 10, "extra": 12,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 10, "extra": 13,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 10, "extra": 14,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 10, "extra": 15,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 10, "extra": 16,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 12, "extra": 1,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.007217, "type": "Gauss" },
+          { "index": 1, "stddev": 0.014434, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 12, "extra": 2,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.028868, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 12, "extra": 3,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 12, "extra": 4,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 12, "extra": 5,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 12, "extra": 6,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 12, "extra": 7,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 12, "extra": 8,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 12, "extra": 9,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 12, "extra": 10,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 12, "extra": 11,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 12, "extra": 12,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 12, "extra": 13,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 12, "extra": 14,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 12, "extra": 15,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 9, "layer": 12, "extra": 16,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 14, "layer": 2, "extra": 1,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.007217, "type": "Gauss" },
+          { "index": 1, "stddev": 0.014434, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 14, "layer": 2, "extra": 2,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.028868, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 14, "layer": 2, "extra": 3,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 14, "layer": 2, "extra": 4,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 14, "layer": 4, "extra": 1,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.007217, "type": "Gauss" },
+          { "index": 1, "stddev": 0.014434, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 14, "layer": 4, "extra": 2,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.028868, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 14, "layer": 4, "extra": 3,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 14, "layer": 4, "extra": 4,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 14, "layer": 6, "extra": 1,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.007217, "type": "Gauss" },
+          { "index": 1, "stddev": 0.014434, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 14, "layer": 6, "extra": 2,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.028868, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 14, "layer": 6, "extra": 3,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 14, "layer": 6, "extra": 4,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 14, "layer": 8, "extra": 1,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.007217, "type": "Gauss" },
+          { "index": 1, "stddev": 0.014434, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 14, "layer": 8, "extra": 2,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.028868, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 14, "layer": 8, "extra": 3,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 14, "layer": 8, "extra": 4,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 14, "layer": 10, "extra": 1,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.007217, "type": "Gauss" },
+          { "index": 1, "stddev": 0.014434, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 14, "layer": 10, "extra": 2,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.028868, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 14, "layer": 10, "extra": 3,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 14, "layer": 10, "extra": 4,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 16, "layer": 2, "extra": 1,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.007217, "type": "Gauss" },
+          { "index": 1, "stddev": 0.014434, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 16, "layer": 2, "extra": 2,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.028868, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 16, "layer": 2, "extra": 3,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 16, "layer": 2, "extra": 4,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 16, "layer": 4, "extra": 1,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.007217, "type": "Gauss" },
+          { "index": 1, "stddev": 0.014434, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 16, "layer": 4, "extra": 2,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.028868, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 16, "layer": 4, "extra": 3,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 16, "layer": 4, "extra": 4,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 16, "layer": 6, "extra": 1,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.007217, "type": "Gauss" },
+          { "index": 1, "stddev": 0.014434, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 16, "layer": 6, "extra": 2,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.028868, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 16, "layer": 6, "extra": 3,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 16, "layer": 6, "extra": 4,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 16, "layer": 8, "extra": 1,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.007217, "type": "Gauss" },
+          { "index": 1, "stddev": 0.014434, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 16, "layer": 8, "extra": 2,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.028868, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 16, "layer": 8, "extra": 3,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 16, "layer": 8, "extra": 4,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 16, "layer": 10, "extra": 1,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.007217, "type": "Gauss" },
+          { "index": 1, "stddev": 0.014434, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 16, "layer": 10, "extra": 2,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.028868, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 16, "layer": 10, "extra": 3,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 16, "layer": 10, "extra": 4,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 2, "extra": 1,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.007217, "type": "Gauss" },
+          { "index": 1, "stddev": 0.014434, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 2, "extra": 2,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.028868, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 2, "extra": 3,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 2, "extra": 4,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 2, "extra": 5,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 2, "extra": 6,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 2, "extra": 7,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 2, "extra": 8,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 2, "extra": 9,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 2, "extra": 10,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 2, "extra": 11,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 2, "extra": 12,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 2, "extra": 13,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 2, "extra": 14,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 2, "extra": 15,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 2, "extra": 16,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 4, "extra": 1,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.007217, "type": "Gauss" },
+          { "index": 1, "stddev": 0.014434, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 4, "extra": 2,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.028868, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 4, "extra": 3,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 4, "extra": 4,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 4, "extra": 5,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 4, "extra": 6,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 4, "extra": 7,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 4, "extra": 8,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 4, "extra": 9,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 4, "extra": 10,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 4, "extra": 11,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 4, "extra": 12,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 4, "extra": 13,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 4, "extra": 14,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 4, "extra": 15,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 4, "extra": 16,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 6, "extra": 1,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.007217, "type": "Gauss" },
+          { "index": 1, "stddev": 0.014434, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 6, "extra": 2,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.028868, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 6, "extra": 3,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 6, "extra": 4,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 6, "extra": 5,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 6, "extra": 6,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 6, "extra": 7,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 6, "extra": 8,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 6, "extra": 9,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 6, "extra": 10,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 6, "extra": 11,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 6, "extra": 12,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 6, "extra": 13,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 6, "extra": 14,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 6, "extra": 15,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 6, "extra": 16,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 8, "extra": 1,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.007217, "type": "Gauss" },
+          { "index": 1, "stddev": 0.014434, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 8, "extra": 2,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.028868, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 8, "extra": 3,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 8, "extra": 4,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 8, "extra": 5,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 8, "extra": 6,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 8, "extra": 7,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 8, "extra": 8,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 8, "extra": 9,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 8, "extra": 10,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 8, "extra": 11,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 8, "extra": 12,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 8, "extra": 13,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 8, "extra": 14,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 8, "extra": 15,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 8, "extra": 16,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 10, "extra": 1,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.007217, "type": "Gauss" },
+          { "index": 1, "stddev": 0.014434, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 10, "extra": 2,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.028868, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 10, "extra": 3,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 10, "extra": 4,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 10, "extra": 5,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 10, "extra": 6,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 10, "extra": 7,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 10, "extra": 8,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 10, "extra": 9,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 10, "extra": 10,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 10, "extra": 11,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 10, "extra": 12,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 10, "extra": 13,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 10, "extra": 14,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 10, "extra": 15,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 10, "extra": 16,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 12, "extra": 1,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.007217, "type": "Gauss" },
+          { "index": 1, "stddev": 0.014434, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 12, "extra": 2,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.028868, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 12, "extra": 3,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 12, "extra": 4,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 12, "extra": 5,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 12, "extra": 6,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 12, "extra": 7,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 12, "extra": 8,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 12, "extra": 9,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 12, "extra": 10,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 12, "extra": 11,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 12, "extra": 12,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 12, "extra": 13,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 12, "extra": 14,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 12, "extra": 15,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 19, "layer": 12, "extra": 16,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 20, "layer": 2, "extra": 1,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.007217, "type": "Gauss" },
+          { "index": 1, "stddev": 0.014434, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 20, "layer": 2, "extra": 2,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.028868, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 20, "layer": 2, "extra": 3,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 20, "layer": 2, "extra": 4,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 20, "layer": 2, "extra": 5,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 20, "layer": 2, "extra": 6,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 20, "layer": 2, "extra": 7,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 20, "layer": 2, "extra": 8,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 20, "layer": 2, "extra": 9,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 20, "layer": 4, "extra": 1,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.007217, "type": "Gauss" },
+          { "index": 1, "stddev": 0.014434, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 20, "layer": 4, "extra": 2,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.028868, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 20, "layer": 4, "extra": 3,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 20, "layer": 4, "extra": 4,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 20, "layer": 4, "extra": 5,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 20, "layer": 4, "extra": 6,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 20, "layer": 4, "extra": 7,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 20, "layer": 4, "extra": 8,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 20, "layer": 4, "extra": 9,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 20, "layer": 4, "extra": 10,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 20, "layer": 4, "extra": 11,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 20, "layer": 6, "extra": 1,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.007217, "type": "Gauss" },
+          { "index": 1, "stddev": 0.014434, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 20, "layer": 6, "extra": 2,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.028868, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 20, "layer": 6, "extra": 3,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 20, "layer": 6, "extra": 4,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 20, "layer": 6, "extra": 5,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 20, "layer": 6, "extra": 6,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 20, "layer": 6, "extra": 7,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 20, "layer": 6, "extra": 8,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 20, "layer": 6, "extra": 9,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 20, "layer": 6, "extra": 10,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 20, "layer": 6, "extra": 11,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 20, "layer": 6, "extra": 12,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 20, "layer": 6, "extra": 13,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 2, "extra": 1,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.007217, "type": "Gauss" },
+          { "index": 1, "stddev": 0.014434, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 2, "extra": 2,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.028868, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 2, "extra": 3,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 2, "extra": 4,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 2, "extra": 5,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 2, "extra": 6,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 2, "extra": 7,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 2, "extra": 8,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 2, "extra": 9,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 2, "extra": 10,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 2, "extra": 11,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 2, "extra": 12,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 2, "extra": 13,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 2, "extra": 14,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 2, "extra": 15,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 4, "extra": 1,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.007217, "type": "Gauss" },
+          { "index": 1, "stddev": 0.014434, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 4, "extra": 2,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.028868, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 4, "extra": 3,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 4, "extra": 4,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 4, "extra": 5,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 4, "extra": 6,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 4, "extra": 7,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 4, "extra": 8,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 4, "extra": 9,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 4, "extra": 10,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 4, "extra": 11,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 4, "extra": 12,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 4, "extra": 13,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 4, "extra": 14,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 4, "extra": 15,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 6, "extra": 1,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.007217, "type": "Gauss" },
+          { "index": 1, "stddev": 0.014434, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 6, "extra": 2,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.028868, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 6, "extra": 3,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 6, "extra": 4,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 6, "extra": 5,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 6, "extra": 6,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 6, "extra": 7,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 6, "extra": 8,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 6, "extra": 9,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 6, "extra": 10,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 6, "extra": 11,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 6, "extra": 12,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 6, "extra": 13,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 6, "extra": 14,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 6, "extra": 15,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 8, "extra": 1,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.007217, "type": "Gauss" },
+          { "index": 1, "stddev": 0.014434, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 8, "extra": 2,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.028868, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 8, "extra": 3,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 8, "extra": 4,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 8, "extra": 5,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 8, "extra": 6,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 8, "extra": 7,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 8, "extra": 8,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 8, "extra": 9,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 8, "extra": 10,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 8, "extra": 11,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 8, "extra": 12,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 8, "extra": 13,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 8, "extra": 14,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 8, "extra": 15,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 10, "extra": 1,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.007217, "type": "Gauss" },
+          { "index": 1, "stddev": 0.014434, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 10, "extra": 2,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.028868, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 10, "extra": 3,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 10, "extra": 4,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 10, "extra": 5,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 10, "extra": 6,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 10, "extra": 7,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 10, "extra": 8,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 10, "extra": 9,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 10, "extra": 10,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 10, "extra": 11,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 10, "extra": 12,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 10, "extra": 13,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 10, "extra": 14,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 10, "extra": 15,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 12, "extra": 1,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.007217, "type": "Gauss" },
+          { "index": 1, "stddev": 0.014434, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 12, "extra": 2,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.028868, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 12, "extra": 3,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 12, "extra": 4,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 12, "extra": 5,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 12, "extra": 6,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 12, "extra": 7,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 12, "extra": 8,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 12, "extra": 9,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" },
+          { "index": 1, "stddev": 0.11547, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 12, "extra": 10,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 12, "extra": 11,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 12, "extra": 12,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 12, "extra": 13,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 12, "extra": 14,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    },
+    {"volume": 22, "layer": 12, "extra": 15,
+      "value": {
+        "smearing": [
+          { "index": 0, "stddev": 0.009613, "type": "Gauss" }
+        ]
+      }
+    }
+  ]
+}

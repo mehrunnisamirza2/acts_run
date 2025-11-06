@@ -1,0 +1,1581 @@
+04:32:25    PropagationA   DEBUG     Propagating 1 input trackparameters
+04:32:25    PropagationA   DEBUG     Test propagation/extrapolation starts
+04:32:25    PropagationA   VERBOSE   Loop protection activated
+04:32:25    Navigator      VERBOSE   No Volume | Initialization.
+04:32:25    Navigator      VERBOSE   No Volume | Slow start initialization through search.
+04:32:25    Navigator      VERBOSE   No Volume | Starting from position (0.0000, 0.0000, 0.0000) and direction (0.0000, 1.0000, 0.0000)
+04:32:25    Navigator      VERBOSE   beampipe::Barrel | Start volume resolved.
+04:32:25    Navigator      VERBOSE   beampipe::Barrel | Start volume resolved.
+04:32:25    Navigator      VERBOSE   beampipe::Barrel | Start layer resolved vol=2|lay=1
+04:32:25    Navigator      VERBOSE   0 surface candidates found at path(s): 
+04:32:25    Navigator      VERBOSE   beampipe::Barrel | No surface candidates found.
+04:32:25    Navigator      VERBOSE   beampipe::Barrel | Current surface set to start surface undefined
+04:32:25    SympyPropaga   VERBOSE   state.options.loopProtection = False
+04:32:25    SympyPropaga   VERBOSE   0
+04:32:25    SympyPropaga   VERBOSE   Entering propagation.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to ( +∞,  +∞,  +∞,  5000)
+04:32:25    SympyPropaga   VERBOSE   Starting stepping loop.
+04:32:25    Navigator      VERBOSE   beampipe::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   beampipe::Barrel | No surfaces present, target at layer first.
+04:32:25    Navigator      VERBOSE   beampipe::Barrel | No layers present, resolve volume first.
+04:32:25    Navigator      VERBOSE   beampipe::Barrel | Searching for compatible layers.
+04:32:25    Navigator      VERBOSE   0 layer candidates found at path(s): 
+04:32:25    Navigator      VERBOSE   beampipe::Barrel | No compatible layer candidates found.
+04:32:25    Navigator      VERBOSE   beampipe::Barrel | Last layer done, target volume boundary.
+04:32:25    Navigator      VERBOSE   beampipe::Barrel | Try to find boundaries, we are at: 0 0 0, dir: 6.12323e-17           1 6.12323e-17
+04:32:25    Navigator      VERBOSE   Finding compatibleBoundaries
+04:32:25    Navigator      VERBOSE   Volume reports 3 boundary surfaces
+04:32:25    Navigator      VERBOSE   Consider boundary surface vol=2|bnd=1
+04:32:25    Navigator      VERBOSE   No intersection accepted
+04:32:25    Navigator      VERBOSE    - Surface intersecion invalid
+04:32:25    Navigator      VERBOSE   Consider boundary surface vol=2|bnd=2
+04:32:25    Navigator      VERBOSE   No intersection accepted
+04:32:25    Navigator      VERBOSE    - Surface intersecion invalid
+04:32:25    Navigator      VERBOSE   Consider boundary surface vol=22|bnd=4
+04:32:25    Navigator      VERBOSE   Check intersection with surface vol=22|bnd=4
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: 0.0001, 1.79769e+308, -23.1013
+04:32:25    Navigator      VERBOSE   Intersection is OUTSIDE limit because: 
+04:32:25    Navigator      VERBOSE   - intersection path length -23.1013 <= near limit 0.0001
+04:32:25    Navigator      VERBOSE   Check intersection with surface vol=22|bnd=4
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: 0.0001, 1.79769e+308, 23.1013
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE    - Proceed with surface
+04:32:25    Navigator      VERBOSE   Volume reports 0 confined dense volumes
+04:32:25    Navigator      VERBOSE   1 boundary candidates found at path(s): 23.1013  
+04:32:25    Navigator      VERBOSE   beampipe::Barrel | Navigation stepSize updated to ( +∞, 23.1013,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   beampipe::Barrel | Target set to next boundary.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 23.1013 performed
+04:32:25    Navigator      VERBOSE   beampipe::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=22|bnd=4 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.000184681
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   beampipe::Barrel | Post step: in boundary handling.
+04:32:25    Navigator      VERBOSE   beampipe::Barrel | Staying focussed on boundary.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to ( +∞, 0.000184681,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   beampipe::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=22|bnd=4 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.000184681
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   beampipe::Barrel | Boundary reachable, step size updated to ( +∞, 0.000184681,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   beampipe::Barrel | Target set to next boundary.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 0.000184681 performed
+04:32:25    Navigator      VERBOSE   beampipe::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=22|bnd=4 index 1
+04:32:25    Navigator      VERBOSE   Intersection: state is ON SURFACE
+04:32:25    Navigator      VERBOSE   beampipe::Barrel | Status Surface successfully hit, storing it.
+04:32:25    Navigator      VERBOSE   beampipe::Barrel | Current surface set to surface vol=22|bnd=4
+04:32:25    Navigator      VERBOSE   beampipe::Barrel | Post step: in boundary handling.
+04:32:25    Navigator      VERBOSE   beampipe::Barrel | On boundary: update volume information.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Volume updated.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to ( +∞,  +∞,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | No surfaces present, target at layer first.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | No layers present, resolve volume first.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Searching for compatible layers.
+04:32:25    Navigator      VERBOSE   6 layer candidates found at path(s): 1.00002  35.1821  75.1822  125.182  237.965  367.965  
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Target at layer.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Navigation stepSize updated to ( +∞, 1.00002,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 1.00002 performed
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=2|apr=1 index 1
+04:32:25    Navigator      VERBOSE   Intersection: state is ON SURFACE
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Status Surface successfully hit, storing it.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Current surface set to surface vol=15|lay=2|apr=1
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | On layer: update layer information.
+04:32:25    Navigator      VERBOSE   1 surface candidates found at path(s): 3.37182  
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Navigation stepSize updated to ( +∞, 3.37182,  +∞,  5000)
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to ( +∞, 3.37182,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | 1 out of 1 surfaces remain to try.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Next surface candidate will be vol=15|lay=2|apr=2
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=2|apr=2 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 3.37182
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Surface reachable, step size updated to ( +∞, 3.37182,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Target set to next surface.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 3.37182 performed
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=2|apr=2 index 1
+04:32:25    Navigator      VERBOSE   Intersection: state is ON SURFACE
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Status Surface successfully hit, storing it.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Current surface set to surface vol=15|lay=2|apr=2
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Post step: in surface handling.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | On surface: switch forward or release.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Staying focussed on surface.
+04:32:25    SympyPropaga   VERBOSE   MaterialInteractor | Found material on surface vol=15|lay=2|apr=2
+04:32:25    SympyPropaga   VERBOSE   MaterialInteractor | x0=202.267|l0=402.901|ar=10.6635|z=5.01962|molar_rho=0.000178732|t=1.63399 absPdg=mu- mass=105.658MeV momentum=1GeV energyloss=0.595145MeV
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to ( +∞,  +∞,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | No surfaces present, target at layer first.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=4|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 30.8105
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Layer reachable, step size updated to ( +∞, 30.8105,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 30.8105 performed
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=4|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.00216478
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to ( +∞, 0.00216478,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=4|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.00216478
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Layer reachable, step size updated to ( +∞, 0.00216478,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 0.00216478 performed
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=4|apr=1 index 1
+04:32:25    Navigator      VERBOSE   Intersection: state is ON SURFACE
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Status Surface successfully hit, storing it.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Current surface set to surface vol=15|lay=4|apr=1
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | On layer: update layer information.
+04:32:25    Navigator      VERBOSE   1 surface candidates found at path(s): 4.74842  
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Navigation stepSize updated to ( +∞, 4.74842,  +∞,  5000)
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to ( +∞, 4.74842,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | 1 out of 1 surfaces remain to try.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Next surface candidate will be vol=15|lay=4|apr=2
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=4|apr=2 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 4.74842
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Surface reachable, step size updated to ( +∞, 4.74842,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Target set to next surface.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 4.74842 performed
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=4|apr=2 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.000115408
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Post step: in surface handling.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Staying focussed on surface.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to ( +∞, 0.000115408,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | 1 out of 1 surfaces remain to try.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Next surface candidate will be vol=15|lay=4|apr=2
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=4|apr=2 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.000115408
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Surface reachable, step size updated to ( +∞, 0.000115408,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Target set to next surface.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 0.000115408 performed
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=4|apr=2 index 1
+04:32:25    Navigator      VERBOSE   Intersection: state is ON SURFACE
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Status Surface successfully hit, storing it.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Current surface set to surface vol=15|lay=4|apr=2
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Post step: in surface handling.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | On surface: switch forward or release.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Staying focussed on surface.
+04:32:25    SympyPropaga   VERBOSE   MaterialInteractor | Found material on surface vol=15|lay=4|apr=2
+04:32:25    SympyPropaga   VERBOSE   MaterialInteractor | x0=152.667|l0=412.597|ar=12.13|z=5.91917|molar_rho=0.000157392|t=1.49754 absPdg=mu- mass=105.658MeV momentum=0.999402GeV energyloss=0.559929MeV
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to ( +∞,  +∞,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | No surfaces present, target at layer first.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=6|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 35.2563
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Layer reachable, step size updated to ( +∞, 35.2563,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 35.2563 performed
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=6|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.00644979
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to ( +∞, 0.00644979,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=6|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.00644979
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Layer reachable, step size updated to ( +∞, 0.00644979,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 0.00644979 performed
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=6|apr=1 index 1
+04:32:25    Navigator      VERBOSE   Intersection: state is ON SURFACE
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Status Surface successfully hit, storing it.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Current surface set to surface vol=15|lay=6|apr=1
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | On layer: update layer information.
+04:32:25    Navigator      VERBOSE   1 surface candidates found at path(s): 4.23818  
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Navigation stepSize updated to ( +∞, 4.23818,  +∞,  5000)
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to ( +∞, 4.23818,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | 1 out of 1 surfaces remain to try.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Next surface candidate will be vol=15|lay=6|apr=2
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=6|apr=2 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 4.23818
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Surface reachable, step size updated to ( +∞, 4.23818,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Target set to next surface.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 4.23818 performed
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=6|apr=2 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.000156922
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Post step: in surface handling.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Staying focussed on surface.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to ( +∞, 0.000156922,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | 1 out of 1 surfaces remain to try.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Next surface candidate will be vol=15|lay=6|apr=2
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=6|apr=2 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.000156922
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Surface reachable, step size updated to ( +∞, 0.000156922,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Target set to next surface.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 0.000156922 performed
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=6|apr=2 index 1
+04:32:25    Navigator      VERBOSE   Intersection: state is ON SURFACE
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Status Surface successfully hit, storing it.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Current surface set to surface vol=15|lay=6|apr=2
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Post step: in surface handling.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | On surface: switch forward or release.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Staying focussed on surface.
+04:32:25    SympyPropaga   VERBOSE   MaterialInteractor | Found material on surface vol=15|lay=6|apr=2
+04:32:25    SympyPropaga   VERBOSE   MaterialInteractor | x0=150.52|l0=411.842|ar=12.2722|z=5.98188|molar_rho=0.000156766|t=1.49908 absPdg=mu- mass=105.658MeV momentum=0.998839GeV energyloss=0.563733MeV
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to ( +∞,  +∞,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | No surfaces present, target at layer first.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=8|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 45.7786
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Layer reachable, step size updated to ( +∞, 45.7786,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 45.7786 performed
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=8|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.0178347
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (36.1137, 0.0178347,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=8|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.0178347
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Layer reachable, step size updated to (36.1137, 0.0178347,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 0.0178347 performed
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=8|apr=1 index 1
+04:32:25    Navigator      VERBOSE   Intersection: state is ON SURFACE
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Status Surface successfully hit, storing it.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Current surface set to surface vol=15|lay=8|apr=1
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | On layer: update layer information.
+04:32:25    Navigator      VERBOSE   1 surface candidates found at path(s): 3.97684  
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Navigation stepSize updated to (36.1137, 3.97684,  +∞,  5000)
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (36.1137, 3.97684,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | 1 out of 1 surfaces remain to try.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Next surface candidate will be vol=15|lay=8|apr=2
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=8|apr=2 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 3.97684
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Surface reachable, step size updated to (36.1137, 3.97684,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Target set to next surface.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 3.97684 performed
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=8|apr=2 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.000209824
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Post step: in surface handling.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Staying focussed on surface.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (36.1137, 0.000209824,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | 1 out of 1 surfaces remain to try.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Next surface candidate will be vol=15|lay=8|apr=2
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=8|apr=2 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.000209824
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Surface reachable, step size updated to (36.1137, 0.000209824,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Target set to next surface.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 0.000209824 performed
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=8|apr=2 index 1
+04:32:25    Navigator      VERBOSE   Intersection: state is ON SURFACE
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Status Surface successfully hit, storing it.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Current surface set to surface vol=15|lay=8|apr=2
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Post step: in surface handling.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | On surface: switch forward or release.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Staying focussed on surface.
+04:32:25    SympyPropaga   VERBOSE   MaterialInteractor | Found material on surface vol=15|lay=8|apr=2
+04:32:25    SympyPropaga   VERBOSE   MaterialInteractor | x0=149.928|l0=411.645|ar=12.311|z=5.99898|molar_rho=0.00015659|t=1.47437 absPdg=mu- mass=105.658MeV momentum=0.998272GeV energyloss=0.555251MeV
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (36.1137,  +∞,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | No surfaces present, target at layer first.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=10|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 108.876
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Layer reachable, step size updated to (36.1137, 108.876,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 36.1137 performed
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=10|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 72.8278
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (35.9228, 72.8278,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=10|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 72.8278
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Layer reachable, step size updated to (35.9228, 72.8278,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 35.9228 performed
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=10|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 36.9621
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (35.7722, 36.9621,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=10|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 36.9621
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Layer reachable, step size updated to (35.7722, 36.9621,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 35.7722 performed
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=10|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 1.21648
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (35.6293, 1.21648,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=10|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 1.21648
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Layer reachable, step size updated to (35.6293, 1.21648,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 1.21648 performed
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=10|apr=1 index 1
+04:32:25    Navigator      VERBOSE   Intersection: state is ON SURFACE
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Status Surface successfully hit, storing it.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Current surface set to surface vol=15|lay=10|apr=1
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | On layer: update layer information.
+04:32:25    Navigator      VERBOSE   1 surface candidates found at path(s): 19.0948  
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Navigation stepSize updated to (35.6293, 19.0948,  +∞,  5000)
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (35.6293, 19.0948,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | 1 out of 1 surfaces remain to try.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Next surface candidate will be vol=15|lay=10|apr=2
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=10|apr=2 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 19.0948
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Surface reachable, step size updated to (35.6293, 19.0948,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Target set to next surface.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 19.0948 performed
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=10|apr=2 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.00843406
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Post step: in surface handling.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Staying focussed on surface.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (35.6293, 0.00843406,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | 1 out of 1 surfaces remain to try.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Next surface candidate will be vol=15|lay=10|apr=2
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=10|apr=2 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.00843406
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Surface reachable, step size updated to (35.6293, 0.00843406,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Target set to next surface.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 0.00843406 performed
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=10|apr=2 index 1
+04:32:25    Navigator      VERBOSE   Intersection: state is ON SURFACE
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Status Surface successfully hit, storing it.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Current surface set to surface vol=15|lay=10|apr=2
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Post step: in surface handling.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | On surface: switch forward or release.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Staying focussed on surface.
+04:32:25    SympyPropaga   VERBOSE   MaterialInteractor | Found material on surface vol=15|lay=10|apr=2
+04:32:25    SympyPropaga   VERBOSE   MaterialInteractor | x0=150.472|l0=411.929|ar=12.2917|z=5.9947|molar_rho=0.000156596|t=2.9337 absPdg=mu- mass=105.658MeV momentum=0.997713GeV energyloss=1.10407MeV
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (35.6293,  +∞,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | No surfaces present, target at layer first.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=12|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 111.242
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Layer reachable, step size updated to (35.6293, 111.242,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 35.6293 performed
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=12|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 75.7492
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (35.3898, 75.7492,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=12|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 75.7492
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Layer reachable, step size updated to (35.3898, 75.7492,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 35.3898 performed
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=12|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 40.4643
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (35.2653, 40.4643,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=12|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 40.4643
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Layer reachable, step size updated to (35.2653, 40.4643,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 35.2653 performed
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=12|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 5.24858
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (35.1473, 5.24858,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=12|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 5.24858
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Layer reachable, step size updated to (35.1473, 5.24858,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 5.24858 performed
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=12|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.000963578
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (35.1473, 0.000963578,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=12|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.000963578
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Layer reachable, step size updated to (35.1473, 0.000963578,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 0.000963578 performed
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=12|apr=1 index 1
+04:32:25    Navigator      VERBOSE   Intersection: state is ON SURFACE
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Status Surface successfully hit, storing it.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Current surface set to surface vol=15|lay=12|apr=1
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | On layer: update layer information.
+04:32:25    Navigator      VERBOSE   1 surface candidates found at path(s): 18.7924  
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Navigation stepSize updated to (35.1473, 18.7924,  +∞,  5000)
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (35.1473, 18.7924,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | 1 out of 1 surfaces remain to try.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Next surface candidate will be vol=15|lay=12|apr=2
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=12|apr=2 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 18.7924
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Surface reachable, step size updated to (35.1473, 18.7924,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Target set to next surface.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 18.7924 performed
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=12|apr=2 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.0123978
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Post step: in surface handling.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Staying focussed on surface.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (35.1473, 0.0123978,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | 1 out of 1 surfaces remain to try.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Next surface candidate will be vol=15|lay=12|apr=2
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=12|apr=2 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.0123978
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Surface reachable, step size updated to (35.1473, 0.0123978,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Target set to next surface.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 0.0123978 performed
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=15|lay=12|apr=2 index 1
+04:32:25    Navigator      VERBOSE   Intersection: state is ON SURFACE
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Status Surface successfully hit, storing it.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Current surface set to surface vol=15|lay=12|apr=2
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Post step: in surface handling.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | On surface: switch forward or release.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Staying focussed on surface.
+04:32:25    SympyPropaga   VERBOSE   MaterialInteractor | Found material on surface vol=15|lay=12|apr=2
+04:32:25    SympyPropaga   VERBOSE   MaterialInteractor | x0=150.172|l0=411.783|ar=12.3165|z=6.00598|molar_rho=0.000156498|t=2.98797 absPdg=mu- mass=105.658MeV momentum=0.996603GeV energyloss=1.1256MeV
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (35.1473,  +∞,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | No surfaces present, target at layer first.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Last layer done, target volume boundary.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Try to find boundaries, we are at:    -50.4094     406.621 2.51528e-14, dir:   -0.244331    0.969692 6.12323e-17
+04:32:25    Navigator      VERBOSE   Finding compatibleBoundaries
+04:32:25    Navigator      VERBOSE   Volume reports 4 boundary surfaces
+04:32:25    Navigator      VERBOSE   Consider boundary surface vol=15|bnd=1
+04:32:25    Navigator      VERBOSE   No intersection accepted
+04:32:25    Navigator      VERBOSE    - Surface intersecion invalid
+04:32:25    Navigator      VERBOSE   Consider boundary surface vol=16|bnd=1
+04:32:25    Navigator      VERBOSE   No intersection accepted
+04:32:25    Navigator      VERBOSE    - Surface intersecion invalid
+04:32:25    Navigator      VERBOSE   Consider boundary surface vol=18|bnd=4
+04:32:25    Navigator      VERBOSE   Check intersection with surface vol=18|bnd=4
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: 0.0001, 1.79769e+308, -814.236
+04:32:25    Navigator      VERBOSE   Intersection is OUTSIDE limit because: 
+04:32:25    Navigator      VERBOSE   - intersection path length -814.236 <= near limit 0.0001
+04:32:25    Navigator      VERBOSE   Check intersection with surface vol=18|bnd=4
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: 0.0001, 1.79769e+308, 1.00765
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE    - Proceed with surface
+04:32:25    Navigator      VERBOSE   Consider boundary surface vol=22|bnd=4
+04:32:25    Navigator      VERBOSE   No intersection accepted
+04:32:25    Navigator      VERBOSE    - Surface intersecion invalid
+04:32:25    Navigator      VERBOSE   Volume reports 0 confined dense volumes
+04:32:25    Navigator      VERBOSE   1 boundary candidates found at path(s): 1.00765  
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Navigation stepSize updated to (35.1473, 1.00765,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Target set to next boundary.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 1.00765 performed
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|bnd=4 index 1
+04:32:25    Navigator      VERBOSE   Intersection: state is ON SURFACE
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Status Surface successfully hit, storing it.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Current surface set to surface vol=18|bnd=4
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | Post step: in boundary handling.
+04:32:25    Navigator      VERBOSE   FCChhInner::Barrel | On boundary: update volume information.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Volume updated.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (35.1473,  +∞,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | No surfaces present, target at layer first.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | No layers present, resolve volume first.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Searching for compatible layers.
+04:32:25    Navigator      VERBOSE   6 layer candidates found at path(s): 110.951  324.116  518.972  713.981  908.874  1098.8  
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target at layer.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Navigation stepSize updated to (35.1473, 110.951,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 35.1473 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=2|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 76.0132
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (34.9293, 76.0132,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=2|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 76.0132
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (34.9293, 76.0132,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 34.9293 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=2|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 41.2366
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (34.8276, 41.2366,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=2|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 41.2366
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (34.8276, 41.2366,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 34.8276 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=2|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 6.48002
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (34.7314, 6.48002,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=2|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 6.48002
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (34.7314, 6.48002,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 6.48002 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=2|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.00197406
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (34.7314, 0.00197406,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=2|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.00197406
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (34.7314, 0.00197406,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 0.00197406 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=2|apr=1 index 1
+04:32:25    Navigator      VERBOSE   Intersection: state is ON SURFACE
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Status Surface successfully hit, storing it.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Current surface set to surface vol=18|lay=2|apr=1
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | On layer: update layer information.
+04:32:25    Navigator      VERBOSE   0 surface candidates found at path(s): 
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | No surface candidates found.
+04:32:25    SympyPropaga   VERBOSE   MaterialInteractor | Found material on surface vol=18|lay=2|apr=1
+04:32:25    SympyPropaga   VERBOSE   MaterialInteractor | x0=150.391|l0=411.881|ar=12.298|z=5.99741|molar_rho=0.000156577|t=2.9881 absPdg=mu- mass=105.658MeV momentum=0.995471GeV energyloss=1.12456MeV
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (34.7314,  +∞,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | No surfaces present, target at layer first.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=2|apr=1 index 1
+04:32:25    Navigator      VERBOSE   Intersection: state is ON SURFACE
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer intersection not valid, skipping it.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=4|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 214.325
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (34.7314, 214.325,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 34.7314 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=4|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 180.087
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (34.5945, 180.087,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=4|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 180.087
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (34.5945, 180.087,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 34.5945 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=4|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 145.953
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (34.5098, 145.953,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=4|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 145.953
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (34.5098, 145.953,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 34.5098 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=4|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 111.852
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (34.43, 111.852,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=4|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 111.852
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (34.43, 111.852,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 34.43 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=4|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 77.7567
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (34.355, 77.7567,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=4|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 77.7567
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (34.355, 77.7567,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 34.355 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=4|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 43.6392
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (34.2846, 43.6392,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=4|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 43.6392
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (34.2846, 43.6392,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 34.2846 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=4|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 9.46868
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (34.2187, 9.46868,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=4|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 9.46868
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (34.2187, 9.46868,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 9.46868 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=4|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.00601958
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (34.2187, 0.00601958,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=4|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.00601958
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (34.2187, 0.00601958,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 0.00601958 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=4|apr=1 index 1
+04:32:25    Navigator      VERBOSE   Intersection: state is ON SURFACE
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Status Surface successfully hit, storing it.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Current surface set to surface vol=18|lay=4|apr=1
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | On layer: update layer information.
+04:32:25    Navigator      VERBOSE   0 surface candidates found at path(s): 
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | No surface candidates found.
+04:32:25    SympyPropaga   VERBOSE   MaterialInteractor | Found material on surface vol=18|lay=4|apr=1
+04:32:25    SympyPropaga   VERBOSE   MaterialInteractor | x0=149.987|l0=411.765|ar=12.3271|z=6.01096|molar_rho=0.000156434|t=2.94428 absPdg=mu- mass=105.658MeV momentum=0.99434GeV energyloss=1.10922MeV
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (34.2187,  +∞,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | No surfaces present, target at layer first.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=4|apr=1 index 1
+04:32:25    Navigator      VERBOSE   Intersection: state is ON SURFACE
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer intersection not valid, skipping it.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=6|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 198.353
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (34.2187, 198.353,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 34.2187 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=6|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 164.83
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (34.1121, 164.83,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=6|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 164.83
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (34.1121, 164.83,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 34.1121 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=6|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 131.337
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (34.056, 131.337,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=6|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 131.337
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (34.056, 131.337,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 34.056 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=6|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 97.8021
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (34.004, 97.8021,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=6|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 97.8021
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (34.004, 97.8021,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 34.004 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=6|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 64.1978
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.9561, 64.1978,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=6|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 64.1978
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (33.9561, 64.1978,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 33.9561 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=6|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 30.4942
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.9121, 30.4942,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=6|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 30.4942
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (33.9121, 30.4942,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 30.4942 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=6|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.0783501
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.9121, 0.0783501,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=6|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.0783501
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (33.9121, 0.0783501,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 0.0783501 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=6|apr=1 index 1
+04:32:25    Navigator      VERBOSE   Intersection: state is ON SURFACE
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Status Surface successfully hit, storing it.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Current surface set to surface vol=18|lay=6|apr=1
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | On layer: update layer information.
+04:32:25    Navigator      VERBOSE   0 surface candidates found at path(s): 
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | No surface candidates found.
+04:32:25    SympyPropaga   VERBOSE   MaterialInteractor | Found material on surface vol=18|lay=6|apr=1
+04:32:25    SympyPropaga   VERBOSE   MaterialInteractor | x0=149.409|l0=411.593|ar=12.357|z=6.02301|molar_rho=0.000156308|t=3.73774 absPdg=mu- mass=105.658MeV momentum=0.993225GeV energyloss=1.40944MeV
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.9121,  +∞,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | No surfaces present, target at layer first.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=6|apr=1 index 1
+04:32:25    Navigator      VERBOSE   Intersection: state is ON SURFACE
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer intersection not valid, skipping it.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=8|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 201.392
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (33.9121, 201.392,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 33.9121 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=8|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 168.414
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.8027, 168.414,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=8|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 168.414
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (33.8027, 168.414,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 33.8027 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=8|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 135.433
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.7698, 135.433,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=8|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 135.433
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (33.7698, 135.433,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 33.7698 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=8|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 102.352
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.7406, 102.352,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=8|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 102.352
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (33.7406, 102.352,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 33.7406 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=8|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 69.1422
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.715, 69.1422,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=8|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 69.1422
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (33.715, 69.1422,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 33.715 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=8|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 35.7738
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.6931, 35.7738,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=8|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 35.7738
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (33.6931, 35.7738,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 33.6931 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=8|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 2.21388
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.6747, 2.21388,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=8|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 2.21388
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (33.6747, 2.21388,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 2.21388 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=8|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.000531997
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.6747, 0.000531997,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=8|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.000531997
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (33.6747, 0.000531997,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 0.000531997 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=8|apr=1 index 1
+04:32:25    Navigator      VERBOSE   Intersection: state is ON SURFACE
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Status Surface successfully hit, storing it.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Current surface set to surface vol=18|lay=8|apr=1
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | On layer: update layer information.
+04:32:25    Navigator      VERBOSE   0 surface candidates found at path(s): 
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | No surface candidates found.
+04:32:25    SympyPropaga   VERBOSE   MaterialInteractor | Found material on surface vol=18|lay=8|apr=1
+04:32:25    SympyPropaga   VERBOSE   MaterialInteractor | x0=149.361|l0=411.553|ar=12.3595|z=6.02367|molar_rho=0.000156309|t=3.82719 absPdg=mu- mass=105.658MeV momentum=0.991807GeV energyloss=1.44306MeV
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.6747,  +∞,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | No surfaces present, target at layer first.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=8|apr=1 index 1
+04:32:25    Navigator      VERBOSE   Intersection: state is ON SURFACE
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer intersection not valid, skipping it.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=10|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 205.009
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (33.6747, 205.009,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 33.6747 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=10|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 172.53
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.622, 172.53,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=10|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 172.53
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (33.622, 172.53,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 33.622 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=10|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 139.958
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.611, 139.958,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=10|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 139.958
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (33.611, 139.958,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 33.611 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=10|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 107.227
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.6034, 107.227,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=10|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 107.227
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (33.6034, 107.227,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 33.6034 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=10|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 74.3087
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.5993, 74.3087,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=10|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 74.3087
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (33.5993, 74.3087,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 33.5993 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=10|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 41.1704
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.5986, 41.1704,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=10|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 41.1704
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (33.5986, 41.1704,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 33.5986 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=10|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 7.77787
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.6015, 7.77787,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=10|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 7.77787
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (33.6015, 7.77787,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 7.77787 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=10|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.00788309
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.6015, 0.00788309,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=10|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.00788309
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (33.6015, 0.00788309,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 0.00788309 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=10|apr=1 index 1
+04:32:25    Navigator      VERBOSE   Intersection: state is ON SURFACE
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Status Surface successfully hit, storing it.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Current surface set to surface vol=18|lay=10|apr=1
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | On layer: update layer information.
+04:32:25    Navigator      VERBOSE   0 surface candidates found at path(s): 
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | No surface candidates found.
+04:32:25    SympyPropaga   VERBOSE   MaterialInteractor | Found material on surface vol=18|lay=10|apr=1
+04:32:25    SympyPropaga   VERBOSE   MaterialInteractor | x0=149.287|l0=411.549|ar=12.3653|z=6.02666|molar_rho=0.000156272|t=3.93071 absPdg=mu- mass=105.658MeV momentum=0.990356GeV energyloss=1.48214MeV
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.6015,  +∞,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | No surfaces present, target at layer first.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=10|apr=1 index 1
+04:32:25    Navigator      VERBOSE   Intersection: state is ON SURFACE
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer intersection not valid, skipping it.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=12|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 204.483
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (33.6015, 204.483,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 33.6015 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=12|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 172.342
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.5718, 172.342,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=12|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 172.342
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (33.5718, 172.342,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 33.5718 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=12|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 140.046
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.5825, 140.046,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=12|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 140.046
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (33.5825, 140.046,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 33.5825 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=12|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 107.529
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.5966, 107.529,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=12|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 107.529
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (33.5966, 107.529,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 33.5966 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=12|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 74.7576
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.6143, 74.7576,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=12|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 74.7576
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (33.6143, 74.7576,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 33.6143 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=12|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 41.6983
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.6355, 41.6983,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=12|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 41.6983
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (33.6355, 41.6983,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 33.6355 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=12|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 8.31305
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.6603, 8.31305,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=12|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 8.31305
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (33.6603, 8.31305,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 8.31305 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=12|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.0106513
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Staying focussed on layer.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.6603, 0.0106513,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=12|apr=1 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.0106513
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer reachable, step size updated to (33.6603, 0.0106513,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next layer.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 0.0106513 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=12|apr=1 index 1
+04:32:25    Navigator      VERBOSE   Intersection: state is ON SURFACE
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Status Surface successfully hit, storing it.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Current surface set to surface vol=18|lay=12|apr=1
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in layer handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | On layer: update layer information.
+04:32:25    Navigator      VERBOSE   0 surface candidates found at path(s): 
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | No surface candidates found.
+04:32:25    SympyPropaga   VERBOSE   MaterialInteractor | Found material on surface vol=18|lay=12|apr=1
+04:32:25    SympyPropaga   VERBOSE   MaterialInteractor | x0=149.257|l0=411.538|ar=12.3673|z=6.02756|molar_rho=0.000156263|t=4.10263 absPdg=mu- mass=105.658MeV momentum=0.988866GeV energyloss=1.5468MeV
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.6603,  +∞,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | No surfaces present, target at layer first.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=18|lay=12|apr=1 index 1
+04:32:25    Navigator      VERBOSE   Intersection: state is ON SURFACE
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Layer intersection not valid, skipping it.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Last layer done, target volume boundary.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Try to find boundaries, we are at:    -684.282     1342.96 9.58126e-14, dir:   -0.810057    0.586351 6.12323e-17
+04:32:25    Navigator      VERBOSE   Finding compatibleBoundaries
+04:32:25    Navigator      VERBOSE   Volume reports 4 boundary surfaces
+04:32:25    Navigator      VERBOSE   Consider boundary surface vol=18|bnd=1
+04:32:25    Navigator      VERBOSE   No intersection accepted
+04:32:25    Navigator      VERBOSE    - Surface intersecion invalid
+04:32:25    Navigator      VERBOSE   Consider boundary surface vol=19|bnd=1
+04:32:25    Navigator      VERBOSE   No intersection accepted
+04:32:25    Navigator      VERBOSE    - Surface intersecion invalid
+04:32:25    Navigator      VERBOSE   Consider boundary surface vol=21|bnd=4
+04:32:25    Navigator      VERBOSE   Check intersection with surface vol=21|bnd=4
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: 0.0001, 1.79769e+308, -2731.86
+04:32:25    Navigator      VERBOSE   Intersection is OUTSIDE limit because: 
+04:32:25    Navigator      VERBOSE   - intersection path length -2731.86 <= near limit 0.0001
+04:32:25    Navigator      VERBOSE   Check intersection with surface vol=21|bnd=4
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: 0.0001, 1.79769e+308, 48.3577
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE    - Proceed with surface
+04:32:25    Navigator      VERBOSE   Consider boundary surface vol=18|bnd=4
+04:32:25    Navigator      VERBOSE   No intersection accepted
+04:32:25    Navigator      VERBOSE    - Surface intersecion invalid
+04:32:25    Navigator      VERBOSE   Volume reports 0 confined dense volumes
+04:32:25    Navigator      VERBOSE   1 boundary candidates found at path(s): 48.3577  
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Navigation stepSize updated to (33.6603, 48.3577,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next boundary.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 33.6603 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=21|bnd=4 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 15.0244
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in boundary handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Staying focussed on boundary.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.6566, 15.0244,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=21|bnd=4 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 15.0244
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Boundary reachable, step size updated to (33.6566, 15.0244,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next boundary.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 15.0244 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=21|bnd=4 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.0359545
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in boundary handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Staying focussed on boundary.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.6723, 0.0359545,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=21|bnd=4 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.0359545
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Boundary reachable, step size updated to (33.6723, 0.0359545,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Target set to next boundary.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 0.0359545 performed
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=21|bnd=4 index 1
+04:32:25    Navigator      VERBOSE   Intersection: state is ON SURFACE
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Status Surface successfully hit, storing it.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Current surface set to surface vol=21|bnd=4
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | Post step: in boundary handling.
+04:32:25    Navigator      VERBOSE   FCChhOuter::Barrel | On boundary: update volume information.
+04:32:25    Navigator      VERBOSE   FCChhFwdEcap_Outer::sGap | Volume updated.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.6723,  +∞,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhFwdEcap_Outer::sGap | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   FCChhFwdEcap_Outer::sGap | No surfaces present, target at layer first.
+04:32:25    Navigator      VERBOSE   FCChhFwdEcap_Outer::sGap | No layers present, resolve volume first.
+04:32:25    Navigator      VERBOSE   FCChhFwdEcap_Outer::sGap | Searching for compatible layers.
+04:32:25    Navigator      VERBOSE   0 layer candidates found at path(s): 
+04:32:25    Navigator      VERBOSE   FCChhFwdEcap_Outer::sGap | No compatible layer candidates found.
+04:32:25    Navigator      VERBOSE   FCChhFwdEcap_Outer::sGap | Last layer done, target volume boundary.
+04:32:25    Navigator      VERBOSE   FCChhFwdEcap_Outer::sGap | Try to find boundaries, we are at:    -724.165     1370.94 9.87958e-14, dir:   -0.827049     0.56213 6.12323e-17
+04:32:25    Navigator      VERBOSE   Finding compatibleBoundaries
+04:32:25    Navigator      VERBOSE   Volume reports 4 boundary surfaces
+04:32:25    Navigator      VERBOSE   Consider boundary surface vol=21|bnd=1
+04:32:25    Navigator      VERBOSE   No intersection accepted
+04:32:25    Navigator      VERBOSE    - Surface intersecion invalid
+04:32:25    Navigator      VERBOSE   Consider boundary surface vol=22|bnd=1
+04:32:25    Navigator      VERBOSE   No intersection accepted
+04:32:25    Navigator      VERBOSE    - Surface intersecion invalid
+04:32:25    Navigator      VERBOSE   Consider boundary surface vol=21|bnd=3
+04:32:25    Navigator      VERBOSE   Check intersection with surface vol=21|bnd=3
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: 0.0001, 1.79769e+308, -2740.15
+04:32:25    Navigator      VERBOSE   Intersection is OUTSIDE limit because: 
+04:32:25    Navigator      VERBOSE   - intersection path length -2740.15 <= near limit 0.0001
+04:32:25    Navigator      VERBOSE   Check intersection with surface vol=21|bnd=3
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: 0.0001, 1.79769e+308, 1.01368
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE    - Proceed with surface
+04:32:25    Navigator      VERBOSE   Consider boundary surface vol=21|bnd=4
+04:32:25    Navigator      VERBOSE   Check intersection with surface vol=21|bnd=4
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: 0.0001, 1.79769e+308, -2739.13
+04:32:25    Navigator      VERBOSE   Intersection is OUTSIDE limit because: 
+04:32:25    Navigator      VERBOSE   - intersection path length -2739.13 <= near limit 0.0001
+04:32:25    Navigator      VERBOSE   Check intersection with surface vol=21|bnd=4
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: 0.0001, 1.79769e+308, 2.08291e-07
+04:32:25    Navigator      VERBOSE   Intersection is OUTSIDE limit because: 
+04:32:25    Navigator      VERBOSE   - intersection path length 2.08291e-07 <= near limit 0.0001
+04:32:25    Navigator      VERBOSE   No intersection accepted
+04:32:25    Navigator      VERBOSE    - Surface intersecion invalid
+04:32:25    Navigator      VERBOSE   Volume reports 0 confined dense volumes
+04:32:25    Navigator      VERBOSE   1 boundary candidates found at path(s): 1.01368  
+04:32:25    Navigator      VERBOSE   FCChhFwdEcap_Outer::sGap | Navigation stepSize updated to (33.6723, 1.01368,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhFwdEcap_Outer::sGap | Target set to next boundary.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 1.01368 performed
+04:32:25    Navigator      VERBOSE   FCChhFwdEcap_Outer::sGap | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=21|bnd=3 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.000165562
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhFwdEcap_Outer::sGap | Post step: in boundary handling.
+04:32:25    Navigator      VERBOSE   FCChhFwdEcap_Outer::sGap | Staying focussed on boundary.
+04:32:25    SympyPropaga   VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.6723, 0.000165562,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhFwdEcap_Outer::sGap | Entering navigator::preStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=21|bnd=3 index 1
+04:32:25    Navigator      VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.000165562
+04:32:25    Navigator      VERBOSE   Intersection is WITHIN limit
+04:32:25    Navigator      VERBOSE   Surface is reachable
+04:32:25    Navigator      VERBOSE   FCChhFwdEcap_Outer::sGap | Boundary reachable, step size updated to (33.6723, 0.000165562,  +∞,  5000)
+04:32:25    Navigator      VERBOSE   FCChhFwdEcap_Outer::sGap | Target set to next boundary.
+04:32:25    SympyPropaga   VERBOSE   Step with size = 0.000165562 performed
+04:32:25    Navigator      VERBOSE   FCChhFwdEcap_Outer::sGap | Entering navigator::postStep.
+04:32:25    Navigator      VERBOSE   Update single surface status for surface: vol=21|bnd=3 index 1
+04:32:25    Navigator      VERBOSE   Intersection: state is ON SURFACE
+04:32:25    Navigator      VERBOSE   FCChhFwdEcap_Outer::sGap | Status Surface successfully hit, storing it.
+04:32:25    Navigator      VERBOSE   FCChhFwdEcap_Outer::sGap | Current surface set to surface vol=21|bnd=3
+04:32:25    Navigator      VERBOSE   FCChhFwdEcap_Outer::sGap | Post step: in boundary handling.
+04:32:25    Navigator      VERBOSE   FCChhFwdEcap_Outer::sGap | On boundary: update volume information.
+04:32:25    Navigator      VERBOSE   No Volume | No more volume to progress to, stopping navigation.
+04:32:25    SympyPropaga   VERBOSE   Stepping loop done.
+04:32:25    EventStore#0   VERBOSE   Added object 'propagation_summary' of type NSt3__16vectorIN12ActsExamples18PropagationSummaryENS_9allocatorIS2_EEEE
+04:32:25    EventStore#0   VERBOSE   Added object 'RecordedMaterialTracks' of type NSt3__113unordered_mapImNS_4pairINS1_IN5Eigen6MatrixIdLi3ELi1ELi0ELi3ELi1EEES4_EEN4Acts16RecordedMaterialEEENS_4hashImEENS_8equal_toImEENS_9allocatorINS1_IKmS8_EEEEEE
+04:32:25    Sequencer      VERBOSE   Execute Writer: RootPropagationSummaryWriter
+04:32:25    EventStore#0   VERBOSE   Attempt to get object 'propagation_summary' of type NSt3__16vectorIN12ActsExamples18PropagationSummaryENS_9allocatorIS2_EEEE
+04:32:25    EventStore#0   VERBOSE   Retrieved object 'propagation_summary'
+04:32:25    Sequencer      VERBOSE   Execute Writer: RootPropagationStepsWriter
+04:32:25    EventStore#0   VERBOSE   Attempt to get object 'propagation_summary' of type NSt3__16vectorIN12ActsExamples18PropagationSummaryENS_9allocatorIS2_EEEE
+04:32:25    EventStore#0   VERBOSE   Retrieved object 'propagation_summary'
+04:32:25    Sequencer      DEBUG     finished event 0
+04:32:25    Sequencer      VERBOSE   Finalize sequence elements
+04:32:25    Sequencer      VERBOSE   Finalize Reader: EventGenerator
+04:32:25    Sequencer      VERBOSE   Finalize Algorithm: ParticleTrackParamExtractor
+04:32:25    Sequencer      VERBOSE   Finalize Algorithm: PropagationAlgorithm
+04:32:25    Sequencer      VERBOSE   Finalize Writer: RootPropagationSummaryWriter
+04:32:25    RootPropagat   VERBOSE   Wrote particles to tree 'propagation_summary' in '/Users/mehrunnisamirza/project/acts_run/run_fcchh_v3_scripts/output/propagation_test_sympy__no_context_output/propagation_summary.root'
+04:32:25    Sequencer      VERBOSE   Finalize Writer: RootPropagationStepsWriter
+04:32:25    RootPropagat   VERBOSE   Wrote particles to tree 'propagation_steps' in '/Users/mehrunnisamirza/project/acts_run/run_fcchh_v3_scripts/output/propagation_test_sympy__no_context_output/propagation_steps.root'
+04:32:25    Sequencer      INFO      No unmasked FPEs encountered
+04:32:25    Sequencer      INFO      Processed 1 events in 129.650125 ms (wall clock)
+04:32:25    Sequencer      INFO      Average time per event: 6.786792 ms/event
+04:32:25    Sequencer      DEBUG     Average time per algorithm:
+04:32:25    Sequencer      DEBUG       Reader:EventGenerator: 84.375000 us/event
+04:32:25    Sequencer      DEBUG       Algorithm:ParticleTrackParamExtractor: 19.792000 us/event
+04:32:25    Sequencer      DEBUG       Algorithm:PropagationAlgorithm: 5.965708 ms/event
+04:32:25    Sequencer      DEBUG       Writer:RootPropagationSummaryWriter: 178.542000 us/event
+04:32:25    Sequencer      DEBUG       Writer:RootPropagationStepsWriter: 538.375000 us/event
+
+vol=22|lay=12|sen=809
+vol=22|lay=12|sen=810
+vol=22|lay=12|sen=811
+vol=22|lay=12|sen=812
+vol=22|lay=12|sen=813
+vol=22|lay=12|sen=814
+vol=22|lay=12|sen=815
+vol=22|lay=12|sen=816
+vol=22|lay=12|sen=817
+vol=22|lay=12|sen=818
+vol=22|lay=12|sen=819
+vol=22|lay=12|sen=820
+vol=22|lay=12|sen=821
+vol=22|lay=12|sen=822
+vol=22|lay=12|sen=823
+vol=22|lay=12|sen=824
+vol=22|lay=12|sen=825
+vol=22|lay=12|sen=826
+vol=22|lay=12|sen=827
+vol=22|lay=12|sen=828
+vol=22|lay=12|sen=829
+vol=22|lay=12|sen=830
+vol=22|lay=12|sen=831
+vol=22|lay=12|sen=832
+vol=22|lay=12|sen=833
+vol=22|lay=12|sen=834
+vol=22|lay=12|sen=835
+vol=22|lay=12|sen=836
+vol=22|lay=12|sen=837
+vol=22|lay=12|sen=838
+vol=22|lay=12|sen=839
+vol=22|lay=12|sen=840
+vol=22|lay=12|sen=841
+vol=22|lay=12|sen=842
+vol=22|lay=12|sen=843
+vol=22|lay=12|sen=844
+vol=22|lay=12|sen=845
+vol=22|lay=12|sen=846
+vol=22|lay=12|sen=847
+vol=22|lay=12|sen=848
+vol=22|lay=12|sen=849
+vol=22|lay=12|sen=850
+vol=22|lay=12|sen=851
+vol=22|lay=12|sen=852
+vol=22|lay=12|sen=853
+vol=22|lay=12|sen=854
+vol=22|lay=12|sen=855
+vol=22|lay=12|sen=856
+vol=22|lay=12|sen=857
+vol=22|lay=12|sen=858
+vol=22|lay=12|sen=859
+vol=22|lay=12|sen=860
+vol=22|lay=12|sen=861
+vol=22|lay=12|sen=862
+vol=22|lay=12|sen=863
+vol=22|lay=12|sen=864
+vol=22|lay=12|sen=865
+vol=22|lay=12|sen=866
+vol=22|lay=12|sen=867
+vol=22|lay=12|sen=868
+FPE masks:
+- Core/include/Acts/TrackFitting/detail/GsfComponentMerging.hpp:88: FLTUND: 1
+- Core/include/Acts/TrackFitting/detail/GsfComponentMerging.hpp:198: FLTUND: 1
+- Core/src/Vertexing/AdaptiveMultiVertexFinder.cpp:474: FLTUND: 1
+- Fatras/include/ActsFatras/Physics/ElectroMagnetic/BetheHeitler.hpp:63: FLTUND: 1
+- Fatras/include/ActsFatras/Kernel/detail/SimulationActor.hpp:182: FLTUND: 1

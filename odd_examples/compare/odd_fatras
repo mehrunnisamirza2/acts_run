@@ -1,0 +1,2335 @@
+14:28:52    FatrasSimula   DEBUG     1 input particles
+14:28:52    SimNav         VERBOSE   No Volume | Initialization.
+14:28:52    SimNav         VERBOSE   No Volume | Slow start initialization through search.
+14:28:52    SimNav         VERBOSE   No Volume | Starting from position (0.0000, 0.0000, 0.0000) and direction (0.0000, 1.0000, 0.0000)
+14:28:52    SimNav         VERBOSE   BeamPipe::Barrel | Start volume resolved.
+14:28:52    SimNav         VERBOSE   BeamPipe::Barrel | Start volume resolved.
+14:28:52    SimNav         VERBOSE   BeamPipe::Barrel | Start layer resolved vol=2|lay=1
+14:28:52    SimNav         VERBOSE   0 surface candidates found at path(s): 
+14:28:52    SimNav         VERBOSE   BeamPipe::Barrel | No surface candidates found.
+14:28:52    SimNav         VERBOSE   BeamPipe::Barrel | Current surface set to start surface undefined
+14:28:52    SimProp        VERBOSE   state.options.loopProtection = True
+14:28:52    SimProp        VERBOSE   1
+14:28:52    SimProp        VERBOSE   calculating transverse momentum and helix path
+14:28:52    SimProp        VERBOSE   stepper.absoluteMomentum(state.stepping):1
+14:28:52    SimProp        VERBOSE   helixPath: 10479.2
+14:28:52    SimProp        VERBOSE   Path aborter limit set to 5239.61 (full helix = 10479.2, previous limit = 30000)
+14:28:52    SimProp        VERBOSE   Entering propagation.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to ( +∞,  +∞, 5239.61,  1000)
+14:28:52    SimProp        VERBOSE   Starting stepping loop.
+14:28:52    SimNav         VERBOSE   BeamPipe::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   BeamPipe::Barrel | No surfaces present, target at layer first.
+14:28:52    SimNav         VERBOSE   BeamPipe::Barrel | No layers present, resolve volume first.
+14:28:52    SimNav         VERBOSE   BeamPipe::Barrel | Searching for compatible layers.
+14:28:52    SimNav         VERBOSE   1 layer candidates found at path(s): 24  
+14:28:52    SimNav         VERBOSE   BeamPipe::Barrel | Target at layer.
+14:28:52    SimNav         VERBOSE   BeamPipe::Barrel | Navigation stepSize updated to ( +∞,    24, 5239.61,  1000)
+14:28:52    SimNav         VERBOSE   BeamPipe::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 24 performed
+14:28:52    SimNav         VERBOSE   BeamPipe::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=2|lay=2 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.000207087
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   BeamPipe::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   BeamPipe::Barrel | Staying focussed on layer.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to ( +∞, 0.000207087, 5215.61,  1000)
+14:28:52    SimNav         VERBOSE   BeamPipe::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=2|lay=2 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 5215.61, 0.000207087
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   BeamPipe::Barrel | Layer reachable, step size updated to ( +∞, 0.000207087, 5215.61,  1000)
+14:28:52    SimNav         VERBOSE   BeamPipe::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 0.000207087 performed
+14:28:52    SimNav         VERBOSE   BeamPipe::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=2|lay=2 index 1
+14:28:52    SimNav         VERBOSE   Intersection: state is ON SURFACE
+14:28:52    SimNav         VERBOSE   BeamPipe::Barrel | Status Surface successfully hit, storing it.
+14:28:52    SimNav         VERBOSE   BeamPipe::Barrel | Current surface set to surface vol=2|lay=2
+14:28:52    SimNav         VERBOSE   BeamPipe::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   BeamPipe::Barrel | On layer: update layer information.
+14:28:52    SimNav         VERBOSE   0 surface candidates found at path(s): 
+14:28:52    SimNav         VERBOSE   BeamPipe::Barrel | No surface candidates found.
+Before interaction: Surface vol=2|lay=2
+, selectHitSurface: 0
+has associated detector element: 0
+, isAlive: 1
+Surface ID: vol=2|lay=2, Has material, 
+has associated detector element: 0
+Material slab valid: 1
+After interaction: isAlive: 1
+Before hit selection: selectHitSurface: 0, isAlive: 1
+*NO* hit made on surface vol=2|lay=2 by particle 1|0|1|0|0
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to ( +∞,  +∞, 5215.61,  1000)
+14:28:52    SimNav         VERBOSE   BeamPipe::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   BeamPipe::Barrel | No surfaces present, target at layer first.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=2|lay=2 index 1
+14:28:52    SimNav         VERBOSE   Intersection: state is ON SURFACE
+14:28:52    SimNav         VERBOSE   BeamPipe::Barrel | Layer intersection not valid, skipping it.
+14:28:52    SimNav         VERBOSE   BeamPipe::Barrel | Last layer done, target volume boundary.
+14:28:52    SimNav         VERBOSE   BeamPipe::Barrel | Try to find boundaries, we are at:    -0.17268     23.9994 1.46959e-15, dir:   -0.0139681     0.999902 -0.000126942
+14:28:52    SimNav         VERBOSE   Finding compatibleBoundaries
+14:28:52    SimNav         VERBOSE   Volume reports 3 boundary surfaces
+14:28:52    SimNav         VERBOSE   Consider boundary surface vol=2|bnd=1
+14:28:52    SimNav         VERBOSE   No intersection accepted
+14:28:52    SimNav         VERBOSE    - Surface intersecion invalid
+14:28:52    SimNav         VERBOSE   Consider boundary surface vol=2|bnd=2
+14:28:52    SimNav         VERBOSE   No intersection accepted
+14:28:52    SimNav         VERBOSE    - Surface intersecion invalid
+14:28:52    SimNav         VERBOSE   Consider boundary surface vol=32|bnd=4
+14:28:52    SimNav         VERBOSE   Check intersection with surface vol=32|bnd=4
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: 0.0001, 5215.61, -53.892
+14:28:52    SimNav         VERBOSE   Intersection is OUTSIDE limit because: 
+14:28:52    SimNav         VERBOSE   - intersection path length -53.892 <= near limit 0.0001
+14:28:52    SimNav         VERBOSE   Check intersection with surface vol=32|bnd=4
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: 0.0001, 5215.61, 5.8931
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE    - Proceed with surface
+14:28:52    SimNav         VERBOSE   Volume reports 0 confined dense volumes
+14:28:52    SimNav         VERBOSE   1 boundary candidates found at path(s): 5.8931  
+14:28:52    SimNav         VERBOSE   BeamPipe::Barrel | Navigation stepSize updated to ( +∞, 5.8931, 5215.61,  1000)
+14:28:52    SimNav         VERBOSE   BeamPipe::Barrel | Target set to next boundary.
+14:28:52    SimProp        VERBOSE   Step with size = 5.8931 performed
+14:28:52    SimNav         VERBOSE   BeamPipe::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=32|bnd=4 index 1
+14:28:52    SimNav         VERBOSE   Intersection: state is ON SURFACE
+14:28:52    SimNav         VERBOSE   BeamPipe::Barrel | Status Surface successfully hit, storing it.
+14:28:52    SimNav         VERBOSE   BeamPipe::Barrel | Current surface set to surface vol=32|bnd=4
+14:28:52    SimNav         VERBOSE   BeamPipe::Barrel | Post step: in boundary handling.
+14:28:52    SimNav         VERBOSE   BeamPipe::Barrel | On boundary: update volume information.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Volume updated.
+Before interaction: Surface vol=32|bnd=4
+, selectHitSurface: 0
+has associated detector element: 0
+, isAlive: 1
+Surface ID: vol=32|bnd=4, Has *NO* material, associated detector element: 0
+Before hit selection: selectHitSurface: 0, isAlive: 1
+*NO* hit made on surface vol=32|bnd=4 by particle 1|0|1|0|0
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to ( +∞,  +∞, 5209.72,  1000)
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | No surfaces present, target at layer first.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | No layers present, resolve volume first.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Searching for compatible layers.
+14:28:52    SimNav         VERBOSE   4 layer candidates found at path(s): 1.0001  36.7418  82.544  138.448  
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Target at layer.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Navigation stepSize updated to ( +∞, 1.0001, 5209.72,  1000)
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 1.0001 performed
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=17|lay=2|apr=1 index 1
+14:28:52    SimNav         VERBOSE   Intersection: state is ON SURFACE
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Status Surface successfully hit, storing it.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Current surface set to surface vol=17|lay=2|apr=1
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | On layer: update layer information.
+14:28:52    SimNav         VERBOSE   1 surface candidates found at path(s): 8.46798  
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Navigation stepSize updated to ( +∞, 8.46798,  +∞,  1000)
+Before interaction: Surface vol=17|lay=2|apr=1
+, selectHitSurface: 0
+has associated detector element: 0
+, isAlive: 1
+Surface ID: vol=17|lay=2|apr=1, Has *NO* material, associated detector element: 0
+Before hit selection: selectHitSurface: 0, isAlive: 1
+*NO* hit made on surface vol=17|lay=2|apr=1 by particle 1|0|1|0|0
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to ( +∞, 8.46798, 5208.72,  1000)
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | 1 out of 1 surfaces remain to try.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Next surface candidate will be vol=17|lay=2|apr=2
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=17|lay=2|apr=2 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 5208.72, 8.46798
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Surface reachable, step size updated to ( +∞, 8.46798, 5208.72,  1000)
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Target set to next surface.
+14:28:52    SimProp        VERBOSE   Step with size = 8.46798 performed
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=17|lay=2|apr=2 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.000181324
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Post step: in surface handling.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Staying focussed on surface.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to ( +∞, 0.000181324, 5200.25,  1000)
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | 1 out of 1 surfaces remain to try.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Next surface candidate will be vol=17|lay=2|apr=2
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=17|lay=2|apr=2 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 5200.25, 0.000181324
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Surface reachable, step size updated to ( +∞, 0.000181324, 5200.25,  1000)
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Target set to next surface.
+14:28:52    SimProp        VERBOSE   Step with size = 0.000181324 performed
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=17|lay=2|apr=2 index 1
+14:28:52    SimNav         VERBOSE   Intersection: state is ON SURFACE
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Status Surface successfully hit, storing it.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Current surface set to surface vol=17|lay=2|apr=2
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Post step: in surface handling.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | On surface: switch forward or release.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Staying focussed on surface.
+Before interaction: Surface vol=17|lay=2|apr=2
+, selectHitSurface: 0
+has associated detector element: 0
+, isAlive: 1
+Surface ID: vol=17|lay=2|apr=2, Has material, 
+has associated detector element: 0
+Material slab valid: 1
+After interaction: isAlive: 1
+Before hit selection: selectHitSurface: 0, isAlive: 1
+*NO* hit made on surface vol=17|lay=2|apr=2 by particle 1|0|1|0|0
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to ( +∞,  +∞, 5200.25,  1000)
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | No surfaces present, target at layer first.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=17|lay=4|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 5200.25, 27.2746
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Layer reachable, step size updated to ( +∞, 27.2746, 5200.25,  1000)
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 27.2746 performed
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=17|lay=4|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.00245136
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Staying focussed on layer.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to ( +∞, 0.00245136, 5172.98,  1000)
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=17|lay=4|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 5172.98, 0.00245136
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Layer reachable, step size updated to ( +∞, 0.00245136, 5172.98,  1000)
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 0.00245136 performed
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=17|lay=4|apr=1 index 1
+14:28:52    SimNav         VERBOSE   Intersection: state is ON SURFACE
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Status Surface successfully hit, storing it.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Current surface set to surface vol=17|lay=4|apr=1
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | On layer: update layer information.
+14:28:52    SimNav         VERBOSE   1 surface candidates found at path(s): 8.17327  
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Navigation stepSize updated to ( +∞, 8.17327,  +∞,  1000)
+Before interaction: Surface vol=17|lay=4|apr=1
+, selectHitSurface: 0
+has associated detector element: 0
+, isAlive: 1
+Surface ID: vol=17|lay=4|apr=1, Has *NO* material, associated detector element: 0
+Before hit selection: selectHitSurface: 0, isAlive: 1
+*NO* hit made on surface vol=17|lay=4|apr=1 by particle 1|0|1|0|0
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to ( +∞, 8.17327, 5172.97,  1000)
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | 1 out of 1 surfaces remain to try.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Next surface candidate will be vol=17|lay=4|apr=2
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=17|lay=4|apr=2 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 5172.97, 8.17327
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Surface reachable, step size updated to ( +∞, 8.17327, 5172.97,  1000)
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Target set to next surface.
+14:28:52    SimProp        VERBOSE   Step with size = 8.17327 performed
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=17|lay=4|apr=2 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.000391165
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Post step: in surface handling.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Staying focussed on surface.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to ( +∞, 0.000391165, 5164.8,  1000)
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | 1 out of 1 surfaces remain to try.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Next surface candidate will be vol=17|lay=4|apr=2
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=17|lay=4|apr=2 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 5164.8, 0.000391165
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Surface reachable, step size updated to ( +∞, 0.000391165, 5164.8,  1000)
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Target set to next surface.
+14:28:52    SimProp        VERBOSE   Step with size = 0.000391165 performed
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=17|lay=4|apr=2 index 1
+14:28:52    SimNav         VERBOSE   Intersection: state is ON SURFACE
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Status Surface successfully hit, storing it.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Current surface set to surface vol=17|lay=4|apr=2
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Post step: in surface handling.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | On surface: switch forward or release.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Staying focussed on surface.
+Before interaction: Surface vol=17|lay=4|apr=2
+, selectHitSurface: 0
+has associated detector element: 0
+, isAlive: 1
+Surface ID: vol=17|lay=4|apr=2, Has material, 
+has associated detector element: 0
+Material slab valid: 1
+After interaction: isAlive: 1
+Before hit selection: selectHitSurface: 0, isAlive: 1
+*NO* hit made on surface vol=17|lay=4|apr=2 by particle 1|0|1|0|0
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to ( +∞,  +∞, 5164.8,  1000)
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | No surfaces present, target at layer first.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=17|lay=6|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 5164.8, 37.6366
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Layer reachable, step size updated to ( +∞, 37.6366, 5164.8,  1000)
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 37.6366 performed
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=17|lay=6|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.00875533
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Staying focussed on layer.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (36.2816, 0.00875533, 5127.16,  1000)
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=17|lay=6|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 5127.16, 0.00875533
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Layer reachable, step size updated to (36.2816, 0.00875533, 5127.16,  1000)
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 0.00875533 performed
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=17|lay=6|apr=1 index 1
+14:28:52    SimNav         VERBOSE   Intersection: state is ON SURFACE
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Status Surface successfully hit, storing it.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Current surface set to surface vol=17|lay=6|apr=1
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | On layer: update layer information.
+14:28:52    SimNav         VERBOSE   1 surface candidates found at path(s): 8.16531  
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Navigation stepSize updated to (36.2816, 8.16531,  +∞,  1000)
+Before interaction: Surface vol=17|lay=6|apr=1
+, selectHitSurface: 0
+has associated detector element: 0
+, isAlive: 1
+Surface ID: vol=17|lay=6|apr=1, Has *NO* material, associated detector element: 0
+Before hit selection: selectHitSurface: 0, isAlive: 1
+*NO* hit made on surface vol=17|lay=6|apr=1 by particle 1|0|1|0|0
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (36.2816, 8.16531, 5127.15,  1000)
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | 1 out of 1 surfaces remain to try.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Next surface candidate will be vol=17|lay=6|apr=2
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=17|lay=6|apr=2 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 5127.15, 8.16531
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Surface reachable, step size updated to (36.2816, 8.16531, 5127.15,  1000)
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Target set to next surface.
+14:28:52    SimProp        VERBOSE   Step with size = 8.16531 performed
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=17|lay=6|apr=2 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.000661446
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Post step: in surface handling.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Staying focussed on surface.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (36.2816, 0.000661446, 5118.99,  1000)
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | 1 out of 1 surfaces remain to try.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Next surface candidate will be vol=17|lay=6|apr=2
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=17|lay=6|apr=2 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 5118.99, 0.000661446
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Surface reachable, step size updated to (36.2816, 0.000661446, 5118.99,  1000)
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Target set to next surface.
+14:28:52    SimProp        VERBOSE   Step with size = 0.000661446 performed
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=17|lay=6|apr=2 index 1
+14:28:52    SimNav         VERBOSE   Intersection: state is ON SURFACE
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Status Surface successfully hit, storing it.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Current surface set to surface vol=17|lay=6|apr=2
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Post step: in surface handling.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | On surface: switch forward or release.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Staying focussed on surface.
+Before interaction: Surface vol=17|lay=6|apr=2
+, selectHitSurface: 0
+has associated detector element: 0
+, isAlive: 1
+Surface ID: vol=17|lay=6|apr=2, Has material, 
+has associated detector element: 0
+Material slab valid: 1
+After interaction: isAlive: 1
+Before hit selection: selectHitSurface: 0, isAlive: 1
+*NO* hit made on surface vol=17|lay=6|apr=2 by particle 1|0|1|0|0
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (36.2816,  +∞, 5118.99,  1000)
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | No surfaces present, target at layer first.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=17|lay=8|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 5118.99, 47.7669
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Layer reachable, step size updated to (36.2816, 47.7669, 5118.99,  1000)
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 36.2816 performed
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=17|lay=8|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 11.5069
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Staying focussed on layer.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (36.0568, 11.5069, 5082.71,  1000)
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=17|lay=8|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 5082.71, 11.5069
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Layer reachable, step size updated to (36.0568, 11.5069, 5082.71,  1000)
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 11.5069 performed
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=17|lay=8|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.00186162
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Staying focussed on layer.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (36.0568, 0.00186162, 5071.2,  1000)
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=17|lay=8|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 5071.2, 0.00186162
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Layer reachable, step size updated to (36.0568, 0.00186162, 5071.2,  1000)
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 0.00186162 performed
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=17|lay=8|apr=1 index 1
+14:28:52    SimNav         VERBOSE   Intersection: state is ON SURFACE
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Status Surface successfully hit, storing it.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Current surface set to surface vol=17|lay=8|apr=1
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | On layer: update layer information.
+14:28:52    SimNav         VERBOSE   2 surface candidates found at path(s): 1.6335  8.16407  
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Navigation stepSize updated to (36.0568, 1.6335,  +∞,  1000)
+Before interaction: Surface vol=17|lay=8|apr=1
+, selectHitSurface: 0
+has associated detector element: 0
+, isAlive: 1
+Surface ID: vol=17|lay=8|apr=1, Has *NO* material, associated detector element: 0
+Before hit selection: selectHitSurface: 0, isAlive: 1
+*NO* hit made on surface vol=17|lay=8|apr=1 by particle 1|0|1|0|0
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (36.0568, 1.6335, 5071.2,  1000)
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | 2 out of 2 surfaces remain to try.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Next surface candidate will be vol=17|lay=8|sen=194
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=17|lay=8|sen=194 index 0
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 5071.2, 1.6335
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Surface reachable, step size updated to (36.0568, 1.6335, 5071.2,  1000)
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Target set to next surface.
+14:28:52    SimProp        VERBOSE   Step with size = 1.6335 performed
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=17|lay=8|sen=194 index 0
+14:28:52    SimNav         VERBOSE   Intersection: state is ON SURFACE
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Status Surface successfully hit, storing it.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Current surface set to surface vol=17|lay=8|sen=194
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Post step: in surface handling.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | On surface: switch forward or release.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Staying focussed on surface.
+Before interaction: Surface vol=17|lay=8|sen=194
+, selectHitSurface: 1
+has associated detector element: 1
+, isAlive: 1
+Surface ID: vol=17|lay=8|sen=194, Has *NO* material, associated detector element: 1
+Before hit selection: selectHitSurface: 1, isAlive: 1
+Hit made on surface vol=17|lay=8|sen=194 by particle 1|0|1|0|0
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (36.0568,  +∞, 5069.57,  1000)
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | 1 out of 2 surfaces remain to try.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Next surface candidate will be vol=17|lay=8|apr=2
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=17|lay=8|apr=2 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 5069.57, 6.53093
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Surface reachable, step size updated to (36.0568, 6.53093, 5069.57,  1000)
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Target set to next surface.
+14:28:52    SimProp        VERBOSE   Step with size = 6.53093 performed
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=17|lay=8|apr=2 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.000655331
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Post step: in surface handling.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Staying focussed on surface.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (36.0568, 0.000655331, 5063.03,  1000)
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | 1 out of 2 surfaces remain to try.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Next surface candidate will be vol=17|lay=8|apr=2
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=17|lay=8|apr=2 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 5063.03, 0.000655331
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Surface reachable, step size updated to (36.0568, 0.000655331, 5063.03,  1000)
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Target set to next surface.
+14:28:52    SimProp        VERBOSE   Step with size = 0.000655331 performed
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=17|lay=8|apr=2 index 1
+14:28:52    SimNav         VERBOSE   Intersection: state is ON SURFACE
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Status Surface successfully hit, storing it.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Current surface set to surface vol=17|lay=8|apr=2
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Post step: in surface handling.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | On surface: switch forward or release.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Staying focussed on surface.
+Before interaction: Surface vol=17|lay=8|apr=2
+, selectHitSurface: 0
+has associated detector element: 0
+, isAlive: 1
+Surface ID: vol=17|lay=8|apr=2, Has material, 
+has associated detector element: 0
+Material slab valid: 1
+After interaction: isAlive: 1
+Before hit selection: selectHitSurface: 0, isAlive: 1
+*NO* hit made on surface vol=17|lay=8|apr=2 by particle 1|0|1|0|0
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (36.0568,  +∞, 5063.03,  1000)
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | No surfaces present, target at layer first.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Last layer done, target volume boundary.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Try to find boundaries, we are at: -9.40169  176.243 0.374321, dir: -0.106616  0.994287 0.0051071
+14:28:52    SimNav         VERBOSE   Finding compatibleBoundaries
+14:28:52    SimNav         VERBOSE   Volume reports 4 boundary surfaces
+14:28:52    SimNav         VERBOSE   Consider boundary surface vol=17|bnd=1
+14:28:52    SimNav         VERBOSE   No intersection accepted
+14:28:52    SimNav         VERBOSE    - Surface intersecion invalid
+14:28:52    SimNav         VERBOSE   Consider boundary surface vol=18|bnd=1
+14:28:52    SimNav         VERBOSE   No intersection accepted
+14:28:52    SimNav         VERBOSE    - Surface intersecion invalid
+14:28:52    SimNav         VERBOSE   Consider boundary surface vol=20|bnd=4
+14:28:52    SimNav         VERBOSE   Check intersection with surface vol=20|bnd=4
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: 0.0001, 5063.03, -366.011
+14:28:52    SimNav         VERBOSE   Intersection is OUTSIDE limit because: 
+14:28:52    SimNav         VERBOSE   - intersection path length -366.011 <= near limit 0.0001
+14:28:52    SimNav         VERBOSE   Check intersection with surface vol=20|bnd=4
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: 0.0001, 5063.03, 13.5244
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE    - Proceed with surface
+14:28:52    SimNav         VERBOSE   Consider boundary surface vol=32|bnd=4
+14:28:52    SimNav         VERBOSE   Check intersection with surface vol=32|bnd=4
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: 0.0001, 5063.03, -204.606
+14:28:52    SimNav         VERBOSE   Intersection is OUTSIDE limit because: 
+14:28:52    SimNav         VERBOSE   - intersection path length -204.606 <= near limit 0.0001
+14:28:52    SimNav         VERBOSE   Check intersection with surface vol=32|bnd=4
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: 0.0001, 5063.03, -147.88
+14:28:52    SimNav         VERBOSE   Intersection is OUTSIDE limit because: 
+14:28:52    SimNav         VERBOSE   - intersection path length -147.88 <= near limit 0.0001
+14:28:52    SimNav         VERBOSE   No intersection accepted
+14:28:52    SimNav         VERBOSE    - Surface intersecion invalid
+14:28:52    SimNav         VERBOSE   Volume reports 0 confined dense volumes
+14:28:52    SimNav         VERBOSE   1 boundary candidates found at path(s): 13.5244  
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Navigation stepSize updated to (36.0568, 13.5244, 5063.03,  1000)
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Target set to next boundary.
+14:28:52    SimProp        VERBOSE   Step with size = 13.5244 performed
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=20|bnd=4 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.00287813
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Post step: in boundary handling.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Staying focussed on boundary.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (36.0568, 0.00287813, 5049.51,  1000)
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=20|bnd=4 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 5049.51, 0.00287813
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Boundary reachable, step size updated to (36.0568, 0.00287813, 5049.51,  1000)
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Target set to next boundary.
+14:28:52    SimProp        VERBOSE   Step with size = 0.00287813 performed
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=20|bnd=4 index 1
+14:28:52    SimNav         VERBOSE   Intersection: state is ON SURFACE
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Status Surface successfully hit, storing it.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Current surface set to surface vol=20|bnd=4
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | Post step: in boundary handling.
+14:28:52    SimNav         VERBOSE   Pixels::Barrel | On boundary: update volume information.
+14:28:52    SimNav         VERBOSE   PST::Barrel | Volume updated.
+Before interaction: Surface vol=20|bnd=4
+, selectHitSurface: 0
+has associated detector element: 0
+, isAlive: 1
+Surface ID: vol=20|bnd=4, Has *NO* material, associated detector element: 0
+Before hit selection: selectHitSurface: 0, isAlive: 1
+*NO* hit made on surface vol=20|bnd=4 by particle 1|0|1|0|0
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (36.0568,  +∞, 5049.51,  1000)
+14:28:52    SimNav         VERBOSE   PST::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   PST::Barrel | No surfaces present, target at layer first.
+14:28:52    SimNav         VERBOSE   PST::Barrel | No layers present, resolve volume first.
+14:28:52    SimNav         VERBOSE   PST::Barrel | Searching for compatible layers.
+14:28:52    SimNav         VERBOSE   1 layer candidates found at path(s): 13.0204  
+14:28:52    SimNav         VERBOSE   PST::Barrel | Target at layer.
+14:28:52    SimNav         VERBOSE   PST::Barrel | Navigation stepSize updated to (36.0568, 13.0204, 5049.51,  1000)
+14:28:52    SimNav         VERBOSE   PST::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 13.0204 performed
+14:28:52    SimNav         VERBOSE   PST::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=20|lay=2 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.00287574
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   PST::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   PST::Barrel | Staying focussed on layer.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (36.0568, 0.00287574, 5036.49,  1000)
+14:28:52    SimNav         VERBOSE   PST::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=20|lay=2 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 5036.49, 0.00287574
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   PST::Barrel | Layer reachable, step size updated to (36.0568, 0.00287574, 5036.49,  1000)
+14:28:52    SimNav         VERBOSE   PST::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 0.00287574 performed
+14:28:52    SimNav         VERBOSE   PST::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=20|lay=2 index 1
+14:28:52    SimNav         VERBOSE   Intersection: state is ON SURFACE
+14:28:52    SimNav         VERBOSE   PST::Barrel | Status Surface successfully hit, storing it.
+14:28:52    SimNav         VERBOSE   PST::Barrel | Current surface set to surface vol=20|lay=2
+14:28:52    SimNav         VERBOSE   PST::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   PST::Barrel | On layer: update layer information.
+14:28:52    SimNav         VERBOSE   0 surface candidates found at path(s): 
+14:28:52    SimNav         VERBOSE   PST::Barrel | No surface candidates found.
+Before interaction: Surface vol=20|lay=2
+, selectHitSurface: 0
+has associated detector element: 0
+, isAlive: 1
+Surface ID: vol=20|lay=2, Has material, 
+has associated detector element: 0
+Material slab valid: 1
+After interaction: isAlive: 1
+Before hit selection: selectHitSurface: 0, isAlive: 1
+*NO* hit made on surface vol=20|lay=2 by particle 1|0|1|0|0
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (36.0568,  +∞, 5036.48,  1000)
+14:28:52    SimNav         VERBOSE   PST::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   PST::Barrel | No surfaces present, target at layer first.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=20|lay=2 index 1
+14:28:52    SimNav         VERBOSE   Intersection: state is ON SURFACE
+14:28:52    SimNav         VERBOSE   PST::Barrel | Layer intersection not valid, skipping it.
+14:28:52    SimNav         VERBOSE   PST::Barrel | Last layer done, target volume boundary.
+14:28:52    SimNav         VERBOSE   PST::Barrel | Try to find boundaries, we are at:  -12.443  202.618 0.509917, dir:  -0.122437   0.992464 0.00489189
+14:28:52    SimNav         VERBOSE   Finding compatibleBoundaries
+14:28:52    SimNav         VERBOSE   Volume reports 4 boundary surfaces
+14:28:52    SimNav         VERBOSE   Consider boundary surface vol=20|bnd=1
+14:28:52    SimNav         VERBOSE   No intersection accepted
+14:28:52    SimNav         VERBOSE    - Surface intersecion invalid
+14:28:52    SimNav         VERBOSE   Consider boundary surface vol=21|bnd=1
+14:28:52    SimNav         VERBOSE   No intersection accepted
+14:28:52    SimNav         VERBOSE    - Surface intersecion invalid
+14:28:52    SimNav         VERBOSE   Consider boundary surface vol=25|bnd=4
+14:28:52    SimNav         VERBOSE   Check intersection with surface vol=25|bnd=4
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: 0.0001, 5036.48, -408.245
+14:28:52    SimNav         VERBOSE   Intersection is OUTSIDE limit because: 
+14:28:52    SimNav         VERBOSE   - intersection path length -408.245 <= near limit 0.0001
+14:28:52    SimNav         VERBOSE   Check intersection with surface vol=25|bnd=4
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: 0.0001, 5036.48, 3.00562
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE    - Proceed with surface
+14:28:52    SimNav         VERBOSE   Consider boundary surface vol=20|bnd=4
+14:28:52    SimNav         VERBOSE   Check intersection with surface vol=20|bnd=4
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: 0.0001, 5036.48, -392.213
+14:28:52    SimNav         VERBOSE   Intersection is OUTSIDE limit because: 
+14:28:52    SimNav         VERBOSE   - intersection path length -392.213 <= near limit 0.0001
+14:28:52    SimNav         VERBOSE   Check intersection with surface vol=20|bnd=4
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: 0.0001, 5036.48, -13.0264
+14:28:52    SimNav         VERBOSE   Intersection is OUTSIDE limit because: 
+14:28:52    SimNav         VERBOSE   - intersection path length -13.0264 <= near limit 0.0001
+14:28:52    SimNav         VERBOSE   No intersection accepted
+14:28:52    SimNav         VERBOSE    - Surface intersecion invalid
+14:28:52    SimNav         VERBOSE   Volume reports 0 confined dense volumes
+14:28:52    SimNav         VERBOSE   1 boundary candidates found at path(s): 3.00562  
+14:28:52    SimNav         VERBOSE   PST::Barrel | Navigation stepSize updated to (36.0568, 3.00562, 5036.48,  1000)
+14:28:52    SimNav         VERBOSE   PST::Barrel | Target set to next boundary.
+14:28:52    SimProp        VERBOSE   Step with size = 3.00562 performed
+14:28:52    SimNav         VERBOSE   PST::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=25|bnd=4 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.000166264
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   PST::Barrel | Post step: in boundary handling.
+14:28:52    SimNav         VERBOSE   PST::Barrel | Staying focussed on boundary.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (36.0568, 0.000166264, 5033.48,  1000)
+14:28:52    SimNav         VERBOSE   PST::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=25|bnd=4 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 5033.48, 0.000166264
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   PST::Barrel | Boundary reachable, step size updated to (36.0568, 0.000166264, 5033.48,  1000)
+14:28:52    SimNav         VERBOSE   PST::Barrel | Target set to next boundary.
+14:28:52    SimProp        VERBOSE   Step with size = 0.000166264 performed
+14:28:52    SimNav         VERBOSE   PST::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=25|bnd=4 index 1
+14:28:52    SimNav         VERBOSE   Intersection: state is ON SURFACE
+14:28:52    SimNav         VERBOSE   PST::Barrel | Status Surface successfully hit, storing it.
+14:28:52    SimNav         VERBOSE   PST::Barrel | Current surface set to surface vol=25|bnd=4
+14:28:52    SimNav         VERBOSE   PST::Barrel | Post step: in boundary handling.
+14:28:52    SimNav         VERBOSE   PST::Barrel | On boundary: update volume information.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Volume updated.
+Before interaction: Surface vol=25|bnd=4
+, selectHitSurface: 0
+has associated detector element: 0
+, isAlive: 1
+Surface ID: vol=25|bnd=4, Has *NO* material, associated detector element: 0
+Before hit selection: selectHitSurface: 0, isAlive: 1
+*NO* hit made on surface vol=25|bnd=4 by particle 1|0|1|0|0
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (36.0568,  +∞, 5033.48,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | No surfaces present, target at layer first.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | No layers present, resolve volume first.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Searching for compatible layers.
+14:28:52    SimNav         VERBOSE   4 layer candidates found at path(s): 41.4769  141.267  281.115  441.021  
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Target at layer.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Navigation stepSize updated to (36.0568, 41.4769, 5033.48,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 36.0568 performed
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=2|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 5.4501
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Staying focussed on layer.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (35.6697, 5.4501, 4997.42,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=2|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4997.42, 5.4501
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Layer reachable, step size updated to (35.6697, 5.4501, 4997.42,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 5.4501 performed
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=2|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.000649609
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Staying focussed on layer.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (35.6697, 0.000649609, 4991.97,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=2|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4991.97, 0.000649609
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Layer reachable, step size updated to (35.6697, 0.000649609, 4991.97,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 0.000649609 performed
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=2|apr=1 index 1
+14:28:52    SimNav         VERBOSE   Intersection: state is ON SURFACE
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Status Surface successfully hit, storing it.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Current surface set to surface vol=24|lay=2|apr=1
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | On layer: update layer information.
+14:28:52    SimNav         VERBOSE   2 surface candidates found at path(s): 10.3427  16.6359  
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Navigation stepSize updated to (35.6697, 10.3427,  +∞,  1000)
+Before interaction: Surface vol=24|lay=2|apr=1
+, selectHitSurface: 0
+has associated detector element: 0
+, isAlive: 1
+Surface ID: vol=24|lay=2|apr=1, Has material, 
+has associated detector element: 0
+Material slab valid: 1
+After interaction: isAlive: 1
+Before hit selection: selectHitSurface: 0, isAlive: 1
+*NO* hit made on surface vol=24|lay=2|apr=1 by particle 1|0|1|0|0
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (35.6697, 10.3427, 4991.97,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | 2 out of 2 surfaces remain to try.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Next surface candidate will be vol=24|lay=2|sen=66
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=2|sen=66 index 0
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4991.97, 10.3419
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Surface reachable, step size updated to (35.6697, 10.3419, 4991.97,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Target set to next surface.
+14:28:52    SimProp        VERBOSE   Step with size = 10.3419 performed
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=2|sen=66 index 0
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.00467446
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Post step: in surface handling.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Staying focussed on surface.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (35.6697, 0.00467446, 4981.63,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | 2 out of 2 surfaces remain to try.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Next surface candidate will be vol=24|lay=2|sen=66
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=2|sen=66 index 0
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4981.63, 0.00467446
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Surface reachable, step size updated to (35.6697, 0.00467446, 4981.63,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Target set to next surface.
+14:28:52    SimProp        VERBOSE   Step with size = 0.00467446 performed
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=2|sen=66 index 0
+14:28:52    SimNav         VERBOSE   Intersection: state is ON SURFACE
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Status Surface successfully hit, storing it.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Current surface set to surface vol=24|lay=2|sen=66
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Post step: in surface handling.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | On surface: switch forward or release.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Staying focussed on surface.
+Before interaction: Surface vol=24|lay=2|sen=66
+, selectHitSurface: 1
+has associated detector element: 1
+, isAlive: 1
+Surface ID: vol=24|lay=2|sen=66, Has *NO* material, associated detector element: 1
+Before hit selection: selectHitSurface: 1, isAlive: 1
+Hit made on surface vol=24|lay=2|sen=66 by particle 1|0|1|0|0
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (35.6697,  +∞, 4981.62,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | 1 out of 2 surfaces remain to try.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Next surface candidate will be vol=24|lay=2|sen=45
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=2|sen=45 index 0
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4981.62, 6.30891
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Surface reachable, step size updated to (35.6697, 6.30891, 4981.62,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Target set to next surface.
+14:28:52    SimProp        VERBOSE   Step with size = 6.30891 performed
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=2|sen=45 index 0
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.00379733
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Post step: in surface handling.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Staying focussed on surface.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (35.6697, 0.00379733, 4975.31,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | 1 out of 2 surfaces remain to try.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Next surface candidate will be vol=24|lay=2|sen=45
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=2|sen=45 index 0
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4975.31, 0.00379733
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Surface reachable, step size updated to (35.6697, 0.00379733, 4975.31,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Target set to next surface.
+14:28:52    SimProp        VERBOSE   Step with size = 0.00379733 performed
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=2|sen=45 index 0
+14:28:52    SimNav         VERBOSE   Intersection: state is ON SURFACE
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Status Surface successfully hit, storing it.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Current surface set to surface vol=24|lay=2|sen=45
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Post step: in surface handling.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | On surface: switch forward or release.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Staying focussed on surface.
+Before interaction: Surface vol=24|lay=2|sen=45
+, selectHitSurface: 1
+has associated detector element: 1
+, isAlive: 1
+Surface ID: vol=24|lay=2|sen=45, Has *NO* material, associated detector element: 1
+Before hit selection: selectHitSurface: 1, isAlive: 1
+Hit made on surface vol=24|lay=2|sen=45 by particle 1|0|1|0|0
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (35.6697,  +∞, 4975.31,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | No surfaces present, target at layer first.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=4|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4975.31, 83.2831
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Layer reachable, step size updated to (35.6697, 83.2831, 4975.31,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 35.6697 performed
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=4|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 47.7093
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Staying focussed on layer.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (35.4113, 47.7093, 4939.64,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=4|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4939.64, 47.7093
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Layer reachable, step size updated to (35.4113, 47.7093, 4939.64,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 35.4113 performed
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=4|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 12.3528
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Staying focussed on layer.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (35.2839, 12.3528, 4904.23,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=4|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4904.23, 12.3528
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Layer reachable, step size updated to (35.2839, 12.3528, 4904.23,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 12.3528 performed
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=4|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.00459475
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Staying focussed on layer.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (35.2839, 0.00459475, 4891.88,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=4|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4891.88, 0.00459475
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Layer reachable, step size updated to (35.2839, 0.00459475, 4891.88,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 0.00459475 performed
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=4|apr=1 index 1
+14:28:52    SimNav         VERBOSE   Intersection: state is ON SURFACE
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Status Surface successfully hit, storing it.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Current surface set to surface vol=24|lay=4|apr=1
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | On layer: update layer information.
+14:28:52    SimNav         VERBOSE   1 surface candidates found at path(s): 12.767  
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Navigation stepSize updated to (35.2839, 12.767,  +∞,  1000)
+Before interaction: Surface vol=24|lay=4|apr=1
+, selectHitSurface: 0
+has associated detector element: 0
+, isAlive: 1
+Surface ID: vol=24|lay=4|apr=1, Has material, 
+has associated detector element: 0
+Material slab valid: 1
+After interaction: isAlive: 1
+Before hit selection: selectHitSurface: 0, isAlive: 1
+*NO* hit made on surface vol=24|lay=4|apr=1 by particle 1|0|1|0|0
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (35.2839, 12.767, 4891.87,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | 1 out of 1 surfaces remain to try.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Next surface candidate will be vol=24|lay=4|sen=150
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=4|sen=150 index 0
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4891.87, 12.7668
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Surface reachable, step size updated to (35.2839, 12.7668, 4891.87,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Target set to next surface.
+14:28:52    SimProp        VERBOSE   Step with size = 12.7668 performed
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=4|sen=150 index 0
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.0125595
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Post step: in surface handling.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Staying focussed on surface.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (35.2839, 0.0125595, 4879.11,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | 1 out of 1 surfaces remain to try.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Next surface candidate will be vol=24|lay=4|sen=150
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=4|sen=150 index 0
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4879.11, 0.0125595
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Surface reachable, step size updated to (35.2839, 0.0125595, 4879.11,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Target set to next surface.
+14:28:52    SimProp        VERBOSE   Step with size = 0.0125595 performed
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=4|sen=150 index 0
+14:28:52    SimNav         VERBOSE   Intersection: state is ON SURFACE
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Status Surface successfully hit, storing it.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Current surface set to surface vol=24|lay=4|sen=150
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Post step: in surface handling.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | On surface: switch forward or release.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Staying focussed on surface.
+Before interaction: Surface vol=24|lay=4|sen=150
+, selectHitSurface: 1
+has associated detector element: 1
+, isAlive: 1
+Surface ID: vol=24|lay=4|sen=150, Has *NO* material, associated detector element: 1
+Before hit selection: selectHitSurface: 1, isAlive: 1
+Hit made on surface vol=24|lay=4|sen=150 by particle 1|0|1|0|0
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (35.2839,  +∞, 4879.09,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | No surfaces present, target at layer first.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=6|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4879.09, 127.624
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Layer reachable, step size updated to (35.2839, 127.624, 4879.09,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 35.2839 performed
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=6|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 92.5466
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Staying focussed on layer.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (35.0252, 92.5466, 4843.81,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=6|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4843.81, 92.5466
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Layer reachable, step size updated to (35.0252, 92.5466, 4843.81,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 35.0252 performed
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=6|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 57.6881
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Staying focussed on layer.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (34.9152, 57.6881, 4808.78,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=6|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4808.78, 57.6881
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Layer reachable, step size updated to (34.9152, 57.6881, 4808.78,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 34.9152 performed
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=6|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 22.8774
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Staying focussed on layer.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (34.8112, 22.8774, 4773.87,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=6|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4773.87, 22.8774
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Layer reachable, step size updated to (34.8112, 22.8774, 4773.87,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 22.8774 performed
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=6|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.0219793
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Staying focussed on layer.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (34.8112, 0.0219793, 4750.99,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=6|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4750.99, 0.0219793
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Layer reachable, step size updated to (34.8112, 0.0219793, 4750.99,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 0.0219793 performed
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=6|apr=1 index 1
+14:28:52    SimNav         VERBOSE   Intersection: state is ON SURFACE
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Status Surface successfully hit, storing it.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Current surface set to surface vol=24|lay=6|apr=1
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | On layer: update layer information.
+14:28:52    SimNav         VERBOSE   1 surface candidates found at path(s): 15.8817  
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Navigation stepSize updated to (34.8112, 15.8817,  +∞,  1000)
+Before interaction: Surface vol=24|lay=6|apr=1
+, selectHitSurface: 0
+has associated detector element: 0
+, isAlive: 1
+Surface ID: vol=24|lay=6|apr=1, Has material, 
+has associated detector element: 0
+Material slab valid: 1
+After interaction: isAlive: 1
+Before hit selection: selectHitSurface: 0, isAlive: 1
+*NO* hit made on surface vol=24|lay=6|apr=1 by particle 1|0|1|0|0
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (34.8112, 15.8817, 4750.97,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | 1 out of 1 surfaces remain to try.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Next surface candidate will be vol=24|lay=6|sen=297
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=6|sen=297 index 0
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4750.97, 15.8815
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Surface reachable, step size updated to (34.8112, 15.8815, 4750.97,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Target set to next surface.
+14:28:52    SimProp        VERBOSE   Step with size = 15.8815 performed
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=6|sen=297 index 0
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.0258687
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Post step: in surface handling.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Staying focussed on surface.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (34.8112, 0.0258687, 4735.09,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | 1 out of 1 surfaces remain to try.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Next surface candidate will be vol=24|lay=6|sen=297
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=6|sen=297 index 0
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4735.09, 0.0258687
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Surface reachable, step size updated to (34.8112, 0.0258687, 4735.09,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Target set to next surface.
+14:28:52    SimProp        VERBOSE   Step with size = 0.0258687 performed
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=6|sen=297 index 0
+14:28:52    SimNav         VERBOSE   Intersection: state is ON SURFACE
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Status Surface successfully hit, storing it.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Current surface set to surface vol=24|lay=6|sen=297
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Post step: in surface handling.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | On surface: switch forward or release.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Staying focussed on surface.
+Before interaction: Surface vol=24|lay=6|sen=297
+, selectHitSurface: 1
+has associated detector element: 1
+, isAlive: 1
+Surface ID: vol=24|lay=6|sen=297, Has *NO* material, associated detector element: 1
+Before hit selection: selectHitSurface: 1, isAlive: 1
+Hit made on surface vol=24|lay=6|sen=297 by particle 1|0|1|0|0
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (34.8112,  +∞, 4735.06,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | No surfaces present, target at layer first.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=8|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4735.06, 145.434
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Layer reachable, step size updated to (34.8112, 145.434, 4735.06,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 34.8112 performed
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=8|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 110.964
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Staying focussed on layer.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (34.5907, 110.964, 4700.25,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=8|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4700.25, 110.964
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Layer reachable, step size updated to (34.5907, 110.964, 4700.25,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 34.5907 performed
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=8|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 76.6554
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Staying focussed on layer.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (34.5035, 76.6554, 4665.66,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=8|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4665.66, 76.6554
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Layer reachable, step size updated to (34.5035, 76.6554, 4665.66,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 34.5035 performed
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=8|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 42.3533
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Staying focussed on layer.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (34.4214, 42.3533, 4631.16,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=8|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4631.16, 42.3533
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Layer reachable, step size updated to (34.4214, 42.3533, 4631.16,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 34.4214 performed
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=8|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 8.02681
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Staying focussed on layer.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (34.344, 8.02681, 4596.73,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=8|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4596.73, 8.02681
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Layer reachable, step size updated to (34.344, 8.02681, 4596.73,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 8.02681 performed
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=8|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.00380617
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Staying focussed on layer.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (34.344, 0.00380617, 4588.71,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=8|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4588.71, 0.00380617
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Layer reachable, step size updated to (34.344, 0.00380617, 4588.71,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 0.00380617 performed
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=8|apr=1 index 1
+14:28:52    SimNav         VERBOSE   Intersection: state is ON SURFACE
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Status Surface successfully hit, storing it.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Current surface set to surface vol=24|lay=8|apr=1
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | On layer: update layer information.
+14:28:52    SimNav         VERBOSE   1 surface candidates found at path(s): 11.9782  
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Navigation stepSize updated to (34.344, 11.9782,  +∞,  1000)
+Before interaction: Surface vol=24|lay=8|apr=1
+, selectHitSurface: 0
+has associated detector element: 0
+, isAlive: 1
+Surface ID: vol=24|lay=8|apr=1, Has material, 
+has associated detector element: 0
+Material slab valid: 1
+After interaction: isAlive: 1
+Before hit selection: selectHitSurface: 0, isAlive: 1
+*NO* hit made on surface vol=24|lay=8|apr=1 by particle 1|0|1|0|0
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (34.344, 11.9782, 4588.7,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | 1 out of 1 surfaces remain to try.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Next surface candidate will be vol=24|lay=8|sen=507
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=8|sen=507 index 0
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4588.7, 11.9636
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Surface reachable, step size updated to (34.344, 11.9636, 4588.7,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Target set to next surface.
+14:28:52    SimProp        VERBOSE   Step with size = 11.9636 performed
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=8|sen=507 index 0
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.0146367
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Post step: in surface handling.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Staying focussed on surface.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (34.344, 0.0146367, 4576.74,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | 1 out of 1 surfaces remain to try.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Next surface candidate will be vol=24|lay=8|sen=507
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=8|sen=507 index 0
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4576.74, 0.0146367
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Surface reachable, step size updated to (34.344, 0.0146367, 4576.74,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Target set to next surface.
+14:28:52    SimProp        VERBOSE   Step with size = 0.0146367 performed
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=24|lay=8|sen=507 index 0
+14:28:52    SimNav         VERBOSE   Intersection: state is ON SURFACE
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Status Surface successfully hit, storing it.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Current surface set to surface vol=24|lay=8|sen=507
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Post step: in surface handling.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | On surface: switch forward or release.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Staying focussed on surface.
+Before interaction: Surface vol=24|lay=8|sen=507
+, selectHitSurface: 1
+has associated detector element: 1
+, isAlive: 1
+Surface ID: vol=24|lay=8|sen=507, Has *NO* material, associated detector element: 1
+Before hit selection: selectHitSurface: 1, isAlive: 1
+Hit made on surface vol=24|lay=8|sen=507 by particle 1|0|1|0|0
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (34.344,  +∞, 4576.73,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | No surfaces present, target at layer first.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Last layer done, target volume boundary.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Try to find boundaries, we are at: -130.588  645.417   2.5451, dir:   -0.38569   0.922617 0.00461573
+14:28:52    SimNav         VERBOSE   Finding compatibleBoundaries
+14:28:52    SimNav         VERBOSE   Volume reports 4 boundary surfaces
+14:28:52    SimNav         VERBOSE   Consider boundary surface vol=24|bnd=1
+14:28:52    SimNav         VERBOSE   No intersection accepted
+14:28:52    SimNav         VERBOSE    - Surface intersecion invalid
+14:28:52    SimNav         VERBOSE   Consider boundary surface vol=25|bnd=1
+14:28:52    SimNav         VERBOSE   No intersection accepted
+14:28:52    SimNav         VERBOSE    - Surface intersecion invalid
+14:28:52    SimNav         VERBOSE   Consider boundary surface vol=30|bnd=4
+14:28:52    SimNav         VERBOSE   Check intersection with surface vol=30|bnd=4
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: 0.0001, 4576.73, -1347.47
+14:28:52    SimNav         VERBOSE   Intersection is OUTSIDE limit because: 
+14:28:52    SimNav         VERBOSE   - intersection path length -1347.47 <= near limit 0.0001
+14:28:52    SimNav         VERBOSE   Check intersection with surface vol=30|bnd=4
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: 0.0001, 4576.73, 55.762
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE    - Proceed with surface
+14:28:52    SimNav         VERBOSE   Consider boundary surface vol=25|bnd=4
+14:28:52    SimNav         VERBOSE   Check intersection with surface vol=25|bnd=4
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: 0.0001, 4576.73, -806.903
+14:28:52    SimNav         VERBOSE   Intersection is OUTSIDE limit because: 
+14:28:52    SimNav         VERBOSE   - intersection path length -806.903 <= near limit 0.0001
+14:28:52    SimNav         VERBOSE   Check intersection with surface vol=25|bnd=4
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: 0.0001, 4576.73, -484.802
+14:28:52    SimNav         VERBOSE   Intersection is OUTSIDE limit because: 
+14:28:52    SimNav         VERBOSE   - intersection path length -484.802 <= near limit 0.0001
+14:28:52    SimNav         VERBOSE   No intersection accepted
+14:28:52    SimNav         VERBOSE    - Surface intersecion invalid
+14:28:52    SimNav         VERBOSE   Volume reports 0 confined dense volumes
+14:28:52    SimNav         VERBOSE   1 boundary candidates found at path(s): 55.762  
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Navigation stepSize updated to (34.344, 55.762, 4576.73,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Target set to next boundary.
+14:28:52    SimProp        VERBOSE   Step with size = 34.344 performed
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=30|bnd=4 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 21.572
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Post step: in boundary handling.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Staying focussed on boundary.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (34.2079, 21.572, 4542.38,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=30|bnd=4 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4542.38, 21.572
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Boundary reachable, step size updated to (34.2079, 21.572, 4542.38,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Target set to next boundary.
+14:28:52    SimProp        VERBOSE   Step with size = 21.572 performed
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=30|bnd=4 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.0293131
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Post step: in boundary handling.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Staying focussed on boundary.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (34.2079, 0.0293131, 4520.81,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=30|bnd=4 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4520.81, 0.0293131
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Boundary reachable, step size updated to (34.2079, 0.0293131, 4520.81,  1000)
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Target set to next boundary.
+14:28:52    SimProp        VERBOSE   Step with size = 0.0293131 performed
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=30|bnd=4 index 1
+14:28:52    SimNav         VERBOSE   Intersection: state is ON SURFACE
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Status Surface successfully hit, storing it.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Current surface set to surface vol=30|bnd=4
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | Post step: in boundary handling.
+14:28:52    SimNav         VERBOSE   ShortStrips::Barrel | On boundary: update volume information.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Volume updated.
+Before interaction: Surface vol=30|bnd=4
+, selectHitSurface: 0
+has associated detector element: 0
+, isAlive: 1
+Surface ID: vol=30|bnd=4, Has material, 
+has associated detector element: 0
+Material slab valid: 0
+Before hit selection: selectHitSurface: 0, isAlive: 1
+*NO* hit made on surface vol=30|bnd=4 by particle 1|0|1|0|0
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (34.2079,  +∞, 4520.78,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | No surfaces present, target at layer first.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | No layers present, resolve volume first.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Searching for compatible layers.
+14:28:52    SimNav         VERBOSE   2 layer candidates found at path(s): 89.1333  291.755  
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Target at layer.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Navigation stepSize updated to (34.2079, 89.1333, 4520.78,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 34.2079 performed
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=29|lay=2|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 55.226
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Staying focussed on layer.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (34.1021, 55.226, 4486.57,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=29|lay=2|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4486.57, 55.226
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Layer reachable, step size updated to (34.1021, 55.226, 4486.57,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 34.1021 performed
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=29|lay=2|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 21.298
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Staying focussed on layer.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (34.0429, 21.298, 4452.47,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=29|lay=2|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4452.47, 21.298
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Layer reachable, step size updated to (34.0429, 21.298, 4452.47,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 21.298 performed
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=29|lay=2|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.0325674
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Staying focussed on layer.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (34.0429, 0.0325674, 4431.17,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=29|lay=2|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4431.17, 0.0325674
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Layer reachable, step size updated to (34.0429, 0.0325674, 4431.17,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 0.0325674 performed
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=29|lay=2|apr=1 index 1
+14:28:52    SimNav         VERBOSE   Intersection: state is ON SURFACE
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Status Surface successfully hit, storing it.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Current surface set to surface vol=29|lay=2|apr=1
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | On layer: update layer information.
+14:28:52    SimNav         VERBOSE   2 surface candidates found at path(s): 22.3032  29.5573  
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Navigation stepSize updated to (34.0429, 22.3032,  +∞,  1000)
+Before interaction: Surface vol=29|lay=2|apr=1
+, selectHitSurface: 0
+has associated detector element: 0
+, isAlive: 1
+Surface ID: vol=29|lay=2|apr=1, Has material, 
+has associated detector element: 0
+Material slab valid: 1
+After interaction: isAlive: 1
+Before hit selection: selectHitSurface: 0, isAlive: 1
+*NO* hit made on surface vol=29|lay=2|apr=1 by particle 1|0|1|0|0
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (34.0429, 22.3032, 4431.14,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | 2 out of 2 surfaces remain to try.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Next surface candidate will be vol=29|lay=2|sen=383
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=29|lay=2|sen=383 index 0
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4431.14, 22.3129
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Surface reachable, step size updated to (34.0429, 22.3129, 4431.14,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Target set to next surface.
+14:28:52    SimProp        VERBOSE   Step with size = 22.3129 performed
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=29|lay=2|sen=383 index 0
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.0694939
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Post step: in surface handling.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Staying focussed on surface.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (34.0429, 0.0694939, 4408.83,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | 2 out of 2 surfaces remain to try.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Next surface candidate will be vol=29|lay=2|sen=383
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=29|lay=2|sen=383 index 0
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4408.83, 0.0694939
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Surface reachable, step size updated to (34.0429, 0.0694939, 4408.83,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Target set to next surface.
+14:28:52    SimProp        VERBOSE   Step with size = 0.0694939 performed
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=29|lay=2|sen=383 index 0
+14:28:52    SimNav         VERBOSE   Intersection: state is ON SURFACE
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Status Surface successfully hit, storing it.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Current surface set to surface vol=29|lay=2|sen=383
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Post step: in surface handling.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | On surface: switch forward or release.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Staying focussed on surface.
+Before interaction: Surface vol=29|lay=2|sen=383
+, selectHitSurface: 1
+has associated detector element: 1
+, isAlive: 1
+Surface ID: vol=29|lay=2|sen=383, Has *NO* material, associated detector element: 1
+Before hit selection: selectHitSurface: 1, isAlive: 1
+Hit made on surface vol=29|lay=2|sen=383 by particle 1|0|1|0|0
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (34.0429,  +∞, 4408.76,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | 1 out of 2 surfaces remain to try.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Next surface candidate will be vol=29|lay=2|sen=384
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=29|lay=2|sen=384 index 0
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4408.76, 7.30295
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Surface reachable, step size updated to (34.0429, 7.30295, 4408.76,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Target set to next surface.
+14:28:52    SimProp        VERBOSE   Step with size = 7.30295 performed
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=29|lay=2|sen=384 index 0
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.00763105
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Post step: in surface handling.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Staying focussed on surface.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (34.0429, 0.00763105, 4401.45,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | 1 out of 2 surfaces remain to try.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Next surface candidate will be vol=29|lay=2|sen=384
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=29|lay=2|sen=384 index 0
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4401.45, 0.00763105
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Surface reachable, step size updated to (34.0429, 0.00763105, 4401.45,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Target set to next surface.
+14:28:52    SimProp        VERBOSE   Step with size = 0.00763105 performed
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=29|lay=2|sen=384 index 0
+14:28:52    SimNav         VERBOSE   Intersection: state is ON SURFACE
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Status Surface successfully hit, storing it.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Current surface set to surface vol=29|lay=2|sen=384
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Post step: in surface handling.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | On surface: switch forward or release.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Staying focussed on surface.
+Before interaction: Surface vol=29|lay=2|sen=384
+, selectHitSurface: 1
+has associated detector element: 1
+, isAlive: 1
+Surface ID: vol=29|lay=2|sen=384, Has *NO* material, associated detector element: 1
+Before hit selection: selectHitSurface: 1, isAlive: 1
+Hit made on surface vol=29|lay=2|sen=384 by particle 1|0|1|0|0
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (34.0429,  +∞, 4401.45,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | No surfaces present, target at layer first.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=29|lay=4|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4401.45, 175.468
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Layer reachable, step size updated to (34.0429, 175.468, 4401.45,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 34.0429 performed
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=29|lay=4|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 142.144
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Staying focussed on layer.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.8645, 142.144, 4367.4,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=29|lay=4|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4367.4, 142.144
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Layer reachable, step size updated to (33.8645, 142.144, 4367.4,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 33.8645 performed
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=29|lay=4|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 108.892
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Staying focussed on layer.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.8199, 108.892, 4333.54,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=29|lay=4|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4333.54, 108.892
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Layer reachable, step size updated to (33.8199, 108.892, 4333.54,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 33.8199 performed
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=29|lay=4|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 75.5575
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Staying focussed on layer.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.7791, 75.5575, 4299.72,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=29|lay=4|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4299.72, 75.5575
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Layer reachable, step size updated to (33.7791, 75.5575, 4299.72,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 33.7791 performed
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=29|lay=4|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 42.1116
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Staying focussed on layer.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.7422, 42.1116, 4265.94,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=29|lay=4|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4265.94, 42.1116
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Layer reachable, step size updated to (33.7422, 42.1116, 4265.94,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 33.7422 performed
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=29|lay=4|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 8.523
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Staying focussed on layer.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.7091, 8.523, 4232.2,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=29|lay=4|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4232.2, 8.523
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Layer reachable, step size updated to (33.7091, 8.523, 4232.2,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 8.523 performed
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=29|lay=4|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.00686756
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Staying focussed on layer.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.7091, 0.00686756, 4223.68,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=29|lay=4|apr=1 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4223.68, 0.00686756
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Layer reachable, step size updated to (33.7091, 0.00686756, 4223.68,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 0.00686756 performed
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=29|lay=4|apr=1 index 1
+14:28:52    SimNav         VERBOSE   Intersection: state is ON SURFACE
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Status Surface successfully hit, storing it.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Current surface set to surface vol=29|lay=4|apr=1
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | On layer: update layer information.
+14:28:52    SimNav         VERBOSE   2 surface candidates found at path(s): 16.4805  23.8093  
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Navigation stepSize updated to (33.7091, 16.4805,  +∞,  1000)
+Before interaction: Surface vol=29|lay=4|apr=1
+, selectHitSurface: 0
+has associated detector element: 0
+, isAlive: 1
+Surface ID: vol=29|lay=4|apr=1, Has material, 
+has associated detector element: 0
+Material slab valid: 1
+After interaction: isAlive: 1
+Before hit selection: selectHitSurface: 0, isAlive: 1
+*NO* hit made on surface vol=29|lay=4|apr=1 by particle 1|0|1|0|0
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.7091, 16.4805, 4223.67,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | 2 out of 2 surfaces remain to try.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Next surface candidate will be vol=29|lay=4|sen=719
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=29|lay=4|sen=719 index 0
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4223.67, 16.4966
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Surface reachable, step size updated to (33.7091, 16.4966, 4223.67,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Target set to next surface.
+14:28:52    SimProp        VERBOSE   Step with size = 16.4966 performed
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=29|lay=4|sen=719 index 0
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.0402281
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Post step: in surface handling.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Staying focussed on surface.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.7091, 0.0402281, 4207.17,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | 2 out of 2 surfaces remain to try.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Next surface candidate will be vol=29|lay=4|sen=719
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=29|lay=4|sen=719 index 0
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4207.17, 0.0402281
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Surface reachable, step size updated to (33.7091, 0.0402281, 4207.17,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Target set to next surface.
+14:28:52    SimProp        VERBOSE   Step with size = 0.0402281 performed
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=29|lay=4|sen=719 index 0
+14:28:52    SimNav         VERBOSE   Intersection: state is ON SURFACE
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Status Surface successfully hit, storing it.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Current surface set to surface vol=29|lay=4|sen=719
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Post step: in surface handling.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | On surface: switch forward or release.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Staying focussed on surface.
+Before interaction: Surface vol=29|lay=4|sen=719
+, selectHitSurface: 1
+has associated detector element: 1
+, isAlive: 1
+Surface ID: vol=29|lay=4|sen=719, Has *NO* material, associated detector element: 1
+Before hit selection: selectHitSurface: 1, isAlive: 1
+Hit made on surface vol=29|lay=4|sen=719 by particle 1|0|1|0|0
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.7091,  +∞, 4207.13,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | 1 out of 2 surfaces remain to try.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Next surface candidate will be vol=29|lay=4|sen=720
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=29|lay=4|sen=720 index 0
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4207.13, 7.37198
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Surface reachable, step size updated to (33.7091, 7.37198, 4207.13,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Target set to next surface.
+14:28:52    SimProp        VERBOSE   Step with size = 7.37198 performed
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=29|lay=4|sen=720 index 0
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.00818718
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Post step: in surface handling.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Staying focussed on surface.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.7091, 0.00818718, 4199.76,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | 1 out of 2 surfaces remain to try.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Next surface candidate will be vol=29|lay=4|sen=720
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=29|lay=4|sen=720 index 0
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4199.76, 0.00818718
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Surface reachable, step size updated to (33.7091, 0.00818718, 4199.76,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Target set to next surface.
+14:28:52    SimProp        VERBOSE   Step with size = 0.00818718 performed
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=29|lay=4|sen=720 index 0
+14:28:52    SimNav         VERBOSE   Intersection: state is ON SURFACE
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Status Surface successfully hit, storing it.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Current surface set to surface vol=29|lay=4|sen=720
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Post step: in surface handling.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | On surface: switch forward or release.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Staying focussed on surface.
+Before interaction: Surface vol=29|lay=4|sen=720
+, selectHitSurface: 1
+has associated detector element: 1
+, isAlive: 1
+Surface ID: vol=29|lay=4|sen=720, Has *NO* material, associated detector element: 1
+Before hit selection: selectHitSurface: 1, isAlive: 1
+Hit made on surface vol=29|lay=4|sen=720 by particle 1|0|1|0|0
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.7091,  +∞, 4199.75,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | No surfaces present, target at layer first.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Last layer done, target volume boundary.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Try to find boundaries, we are at: -314.468  973.543  4.26102, dir:  -0.586904   0.809617 0.00802065
+14:28:52    SimNav         VERBOSE   Finding compatibleBoundaries
+14:28:52    SimNav         VERBOSE   Volume reports 4 boundary surfaces
+14:28:52    SimNav         VERBOSE   Consider boundary surface vol=29|bnd=1
+14:28:52    SimNav         VERBOSE   No intersection accepted
+14:28:52    SimNav         VERBOSE    - Surface intersecion invalid
+14:28:52    SimNav         VERBOSE   Consider boundary surface vol=30|bnd=1
+14:28:52    SimNav         VERBOSE   No intersection accepted
+14:28:52    SimNav         VERBOSE    - Surface intersecion invalid
+14:28:52    SimNav         VERBOSE   Consider boundary surface vol=31|bnd=4
+14:28:52    SimNav         VERBOSE   Check intersection with surface vol=31|bnd=4
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: 0.0001, 4199.75, -2008.04
+14:28:52    SimNav         VERBOSE   Intersection is OUTSIDE limit because: 
+14:28:52    SimNav         VERBOSE   - intersection path length -2008.04 <= near limit 0.0001
+14:28:52    SimNav         VERBOSE   Check intersection with surface vol=31|bnd=4
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: 0.0001, 4199.75, 62.395
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE    - Proceed with surface
+14:28:52    SimNav         VERBOSE   Consider boundary surface vol=30|bnd=4
+14:28:52    SimNav         VERBOSE   Check intersection with surface vol=30|bnd=4
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: 0.0001, 4199.75, -1611.9
+14:28:52    SimNav         VERBOSE   Intersection is OUTSIDE limit because: 
+14:28:52    SimNav         VERBOSE   - intersection path length -1611.9 <= near limit 0.0001
+14:28:52    SimNav         VERBOSE   Check intersection with surface vol=30|bnd=4
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: 0.0001, 4199.75, -333.742
+14:28:52    SimNav         VERBOSE   Intersection is OUTSIDE limit because: 
+14:28:52    SimNav         VERBOSE   - intersection path length -333.742 <= near limit 0.0001
+14:28:52    SimNav         VERBOSE   No intersection accepted
+14:28:52    SimNav         VERBOSE    - Surface intersecion invalid
+14:28:52    SimNav         VERBOSE   Volume reports 0 confined dense volumes
+14:28:52    SimNav         VERBOSE   1 boundary candidates found at path(s): 62.395  
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Navigation stepSize updated to (33.7091, 62.395, 4199.75,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Target set to next boundary.
+14:28:52    SimProp        VERBOSE   Step with size = 33.7091 performed
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=31|bnd=4 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 28.9809
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Post step: in boundary handling.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Staying focussed on boundary.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.6102, 28.9809, 4166.04,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=31|bnd=4 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4166.04, 28.9809
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Boundary reachable, step size updated to (33.6102, 28.9809, 4166.04,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Target set to next boundary.
+14:28:52    SimProp        VERBOSE   Step with size = 28.9809 performed
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=31|bnd=4 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.0854658
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Post step: in boundary handling.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Staying focussed on boundary.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.6102, 0.0854658, 4137.06,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=31|bnd=4 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4137.06, 0.0854658
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Boundary reachable, step size updated to (33.6102, 0.0854658, 4137.06,  1000)
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Target set to next boundary.
+14:28:52    SimProp        VERBOSE   Step with size = 0.0854658 performed
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=31|bnd=4 index 1
+14:28:52    SimNav         VERBOSE   Intersection: state is ON SURFACE
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Status Surface successfully hit, storing it.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Current surface set to surface vol=31|bnd=4
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | Post step: in boundary handling.
+14:28:52    SimNav         VERBOSE   LongStrips::Barrel | On boundary: update volume information.
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Volume updated.
+Before interaction: Surface vol=31|bnd=4
+, selectHitSurface: 0
+has associated detector element: 0
+, isAlive: 1
+Surface ID: vol=31|bnd=4, Has material, 
+has associated detector element: 0
+Material slab valid: 0
+Before hit selection: selectHitSurface: 0, isAlive: 1
+*NO* hit made on surface vol=31|bnd=4 by particle 1|0|1|0|0
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.6102,  +∞, 4136.98,  1000)
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | No surfaces present, target at layer first.
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | No layers present, resolve volume first.
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Searching for compatible layers.
+14:28:52    SimNav         VERBOSE   1 layer candidates found at path(s): 102.621  
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Target at layer.
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Navigation stepSize updated to (33.6102, 102.621, 4136.98,  1000)
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 33.6102 performed
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=31|lay=2 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 69.5818
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Staying focussed on layer.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.5721, 69.5818, 4103.37,  1000)
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=31|lay=2 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4103.37, 69.5818
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Layer reachable, step size updated to (33.5721, 69.5818, 4103.37,  1000)
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 33.5721 performed
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=31|lay=2 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 36.3832
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Staying focussed on layer.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.5567, 36.3832, 4069.79,  1000)
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=31|lay=2 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4069.79, 36.3832
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Layer reachable, step size updated to (33.5567, 36.3832, 4069.79,  1000)
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 33.5567 performed
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=31|lay=2 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 2.97331
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Staying focussed on layer.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.5449, 2.97331, 4036.24,  1000)
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=31|lay=2 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4036.24, 2.97331
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Layer reachable, step size updated to (33.5449, 2.97331, 4036.24,  1000)
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 2.97331 performed
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=31|lay=2 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.00102364
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Staying focussed on layer.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.5449, 0.00102364, 4033.26,  1000)
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=31|lay=2 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4033.26, 0.00102364
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Layer reachable, step size updated to (33.5449, 0.00102364, 4033.26,  1000)
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Target set to next layer.
+14:28:52    SimProp        VERBOSE   Step with size = 0.00102364 performed
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=31|lay=2 index 1
+14:28:52    SimNav         VERBOSE   Intersection: state is ON SURFACE
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Status Surface successfully hit, storing it.
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Current surface set to surface vol=31|lay=2
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Post step: in layer handling.
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | On layer: update layer information.
+14:28:52    SimNav         VERBOSE   0 surface candidates found at path(s): 
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | No surface candidates found.
+Before interaction: Surface vol=31|lay=2
+, selectHitSurface: 0
+has associated detector element: 0
+, isAlive: 1
+Surface ID: vol=31|lay=2, Has material, 
+has associated detector element: 0
+Material slab valid: 1
+After interaction: isAlive: 1
+Before hit selection: selectHitSurface: 0, isAlive: 1
+*NO* hit made on surface vol=31|lay=2 by particle 1|0|1|0|0
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.5449,  +∞, 4033.26,  1000)
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | No surfaces present, target at layer first.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=31|lay=2 index 1
+14:28:52    SimNav         VERBOSE   Intersection: state is ON SURFACE
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Layer intersection not valid, skipping it.
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Last layer done, target volume boundary.
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Try to find boundaries, we are at: -418.82 1103.17 5.59637, dir:   -0.656961    0.753925 0.000460855
+14:28:52    SimNav         VERBOSE   Finding compatibleBoundaries
+14:28:52    SimNav         VERBOSE   Volume reports 4 boundary surfaces
+14:28:52    SimNav         VERBOSE   Consider boundary surface vol=31|bnd=1
+14:28:52    SimNav         VERBOSE   No intersection accepted
+14:28:52    SimNav         VERBOSE    - Surface intersecion invalid
+14:28:52    SimNav         VERBOSE   Consider boundary surface vol=32|bnd=1
+14:28:52    SimNav         VERBOSE   No intersection accepted
+14:28:52    SimNav         VERBOSE    - Surface intersecion invalid
+14:28:52    SimNav         VERBOSE   Consider boundary surface vol=31|bnd=3
+14:28:52    SimNav         VERBOSE   Check intersection with surface vol=31|bnd=3
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: 0.0001, 4033.26, -2237.14
+14:28:52    SimNav         VERBOSE   Intersection is OUTSIDE limit because: 
+14:28:52    SimNav         VERBOSE   - intersection path length -2237.14 <= near limit 0.0001
+14:28:52    SimNav         VERBOSE   Check intersection with surface vol=31|bnd=3
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: 0.0001, 4033.26, 23.4246
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE    - Proceed with surface
+14:28:52    SimNav         VERBOSE   Consider boundary surface vol=31|bnd=4
+14:28:52    SimNav         VERBOSE   Check intersection with surface vol=31|bnd=4
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: 0.0001, 4033.26, -2109.2
+14:28:52    SimNav         VERBOSE   Intersection is OUTSIDE limit because: 
+14:28:52    SimNav         VERBOSE   - intersection path length -2109.2 <= near limit 0.0001
+14:28:52    SimNav         VERBOSE   Check intersection with surface vol=31|bnd=4
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: 0.0001, 4033.26, -104.513
+14:28:52    SimNav         VERBOSE   Intersection is OUTSIDE limit because: 
+14:28:52    SimNav         VERBOSE   - intersection path length -104.513 <= near limit 0.0001
+14:28:52    SimNav         VERBOSE   No intersection accepted
+14:28:52    SimNav         VERBOSE    - Surface intersecion invalid
+14:28:52    SimNav         VERBOSE   Volume reports 0 confined dense volumes
+14:28:52    SimNav         VERBOSE   1 boundary candidates found at path(s): 23.4246  
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Navigation stepSize updated to (33.5449, 23.4246, 4033.26,  1000)
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Target set to next boundary.
+14:28:52    SimProp        VERBOSE   Step with size = 23.4246 performed
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=31|bnd=3 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 1.79769e+308, 0.0640989
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Post step: in boundary handling.
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Staying focussed on boundary.
+No current surface for interaction.
+14:28:52    SimProp        VERBOSE   PathLimit aborter | Target stepSize (path limit) updated to (33.5449, 0.0640989, 4009.84,  1000)
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Entering navigator::preStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=31|bnd=3 index 1
+14:28:52    SimNav         VERBOSE    -> near limit, far limit, distance: -1.79769e+308, 4009.84, 0.0640989
+14:28:52    SimNav         VERBOSE   Intersection is WITHIN limit
+14:28:52    SimNav         VERBOSE   Surface is reachable
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Boundary reachable, step size updated to (33.5449, 0.0640989, 4009.84,  1000)
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Target set to next boundary.
+14:28:52    SimProp        VERBOSE   Step with size = 0.0640989 performed
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Entering navigator::postStep.
+14:28:52    SimNav         VERBOSE   Update single surface status for surface: vol=31|bnd=3 index 1
+14:28:52    SimNav         VERBOSE   Intersection: state is ON SURFACE
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Status Surface successfully hit, storing it.
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Current surface set to surface vol=31|bnd=3
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | Post step: in boundary handling.
+14:28:52    SimNav         VERBOSE   Solenoid::Barrel | On boundary: update volume information.
+14:28:52    SimNav         VERBOSE   No Volume | No more volume to progress to, stopping navigation.
+14:28:52    SimProp        VERBOSE   Stepping loop done.
+14:28:52    FatrasSimula   DEBUG     1 simulated particles (initial state)
+14:28:52    FatrasSimula   DEBUG     1 simulated particles (final state)
+14:28:52    FatrasSimula   DEBUG     10 simulated hits
+14:28:52    EventStore#0   VERBOSE   Added object 'particles_simulated' of type N5boost9container8flat_setIN12ActsExamples11SimParticleENS2_6detail17CompareParticleIdEvEE
+14:28:52    EventStore#0   VERBOSE   Added alias object 'particles'
+14:28:52    EventStore#0   VERBOSE   Added object 'simhits' of type N5boost9container13flat_multisetIN10ActsFatras3HitEN12ActsExamples6detail17CompareGeometryIdEvEE
+14:28:52    EventStore#0   VERBOSE   Attempt to get object 'particles_simulated' of type N5boost9container8flat_setIN12ActsExamples11SimParticleENS2_6detail17CompareParticleIdEvEE
+14:28:52    EventStore#0   VERBOSE   Retrieved object 'particles_simulated'
+14:28:52    EventStore#0   VERBOSE   Attempt to get object 'simhits' of type N5boost9container13flat_multisetIN10ActsFatras3HitEN12ActsExamples6detail17CompareGeometryIdEvEE
+14:28:52    EventStore#0   VERBOSE   Retrieved object 'simhits'
+14:28:52    EventStore#0   VERBOSE   Attempt to get object 'particles_simulated' of type N5boost9container8flat_setIN12ActsExamples11SimParticleENS2_6detail17CompareParticleIdEvEE
+14:28:52    EventStore#0   VERBOSE   Retrieved object 'particles_simulated'
+14:28:52    EventStore#0   VERBOSE   Attempt to get object 'simhits' of type N5boost9container13flat_multisetIN10ActsFatras3HitEN12ActsExamples6detail17CompareGeometryIdEvEE
+14:28:52    EventStore#0   VERBOSE   Retrieved object 'simhits'
+14:28:52    EventStore#0   VERBOSE   Attempt to get object 'simhits' of type N5boost9container13flat_multisetIN10ActsFatras3HitEN12ActsExamples6detail17CompareGeometryIdEvEE
+14:28:52    EventStore#0   VERBOSE   Retrieved object 'simhits'
+14:28:52    ObjSimHitWri   VERBOSE   Accepting: Hit above threshold: 0.99782
+14:28:52    ObjSimHitWri   VERBOSE   Accepting: Hit above threshold: 0.995288
+14:28:52    ObjSimHitWri   VERBOSE   Accepting: Hit above threshold: 0.995288
+14:28:52    ObjSimHitWri   VERBOSE   Accepting: Hit above threshold: 0.993185
+14:28:52    ObjSimHitWri   VERBOSE   Accepting: Hit above threshold: 0.992483
+14:28:52    ObjSimHitWri   VERBOSE   Accepting: Hit above threshold: 0.991131
+14:28:52    ObjSimHitWri   VERBOSE   Accepting: Hit above threshold: 0.989328
+14:28:52    ObjSimHitWri   VERBOSE   Accepting: Hit above threshold: 0.989328
+14:28:52    ObjSimHitWri   VERBOSE   Accepting: Hit above threshold: 0.987671
+14:28:52    ObjSimHitWri   VERBOSE   Accepting: Hit above threshold: 0.987671
+14:28:52    Sequencer      INFO      finished event 0
+14:28:52    RootParticle   INFO      Wrote particles to tree 'particles' in '/Users/mehrunnisamirza/project/acts_run/odd_examples/output/fatras_output_test/particles_simulation.root'
+14:28:52    RootSimHitWr   VERBOSE   Wrote hits to tree 'hits' in '/Users/mehrunnisamirza/project/acts_run/odd_examples/output/fatras_output_test/hits.root'
+14:28:52    Sequencer      INFO      No unmasked FPEs encountered
+14:28:52    Sequencer      INFO      Processed 1 events in 128.704166 ms (wall clock)
+14:28:52    Sequencer      INFO      Average time per event: 11.982248 ms/event
+
+r =  820.0000000000001
+vol=30|lay=12|sen=45|ext=1
+r =  820.0000000000001
+vol=30|lay=12|sen=46|ext=1
+r =  820.0
+vol=30|lay=12|sen=47|ext=1
+r =  820.0
+vol=30|lay=12|sen=48|ext=1
+r =  820.0
+vol=30|lay=12|sen=49|ext=1
+r =  820.0
+vol=30|lay=12|sen=50|ext=1
+r =  819.9999999999999
+vol=30|lay=12|sen=51|ext=1
+r =  819.9999999999999
+vol=30|lay=12|sen=52|ext=1
+r =  820.0
+vol=30|lay=12|sen=53|ext=1
+r =  820.0
+vol=30|lay=12|sen=54|ext=1
+r =  820.0000000000001
+vol=30|lay=12|sen=55|ext=1
+r =  820.0000000000001
+vol=30|lay=12|sen=56|ext=1
+r =  819.9999999999999
+vol=30|lay=12|sen=57|ext=1
+r =  819.9999999999999
+vol=30|lay=12|sen=58|ext=1
+r =  820.0
+vol=30|lay=12|sen=59|ext=1
+r =  820.0
+vol=30|lay=12|sen=60|ext=1
+r =  820.0
+vol=30|lay=12|sen=61|ext=1
+r =  820.0
+vol=30|lay=12|sen=62|ext=1
+r =  820.0000000000001
+vol=30|lay=12|sen=63|ext=1
+r =  820.0000000000001
+vol=30|lay=12|sen=64|ext=1
+r =  819.9999999999999
+vol=30|lay=12|sen=65|ext=1
+r =  819.9999999999999
+vol=30|lay=12|sen=66|ext=1
+r =  819.9999999999999
+vol=30|lay=12|sen=67|ext=1
+r =  819.9999999999999
+vol=30|lay=12|sen=68|ext=1
+r =  820.0000000000001
+vol=30|lay=12|sen=69|ext=1
+r =  820.0000000000001
+vol=30|lay=12|sen=70|ext=1
+r =  820.0
+vol=30|lay=12|sen=71|ext=1
+r =  820.0
+vol=30|lay=12|sen=72|ext=1
+r =  820.0
+vol=30|lay=12|sen=73|ext=1
+r =  820.0
+vol=30|lay=12|sen=74|ext=1
+r =  820.0
+vol=30|lay=12|sen=75|ext=1
+r =  820.0
+vol=30|lay=12|sen=76|ext=1
+r =  819.9999999999999
+vol=30|lay=12|sen=77|ext=1
+r =  819.9999999999999
+vol=30|lay=12|sen=78|ext=1
+r =  820.0
+vol=30|lay=12|sen=79|ext=1
+r =  820.0
+vol=30|lay=12|sen=80|ext=1
+r =  820.0000000000001
+vol=30|lay=12|sen=81|ext=1
+r =  820.0000000000001
+vol=30|lay=12|sen=82|ext=1
+r =  820.0
+vol=30|lay=12|sen=83|ext=1
+r =  820.0
+vol=30|lay=12|sen=84|ext=1
+r =  820.0000000000001
+vol=30|lay=12|sen=85|ext=1
+r =  820.0000000000001
+vol=30|lay=12|sen=86|ext=1
+r =  820.0000000000001
+vol=30|lay=12|sen=87|ext=1
+r =  820.0000000000001
+vol=30|lay=12|sen=88|ext=1
+r =  819.9999999999999
+vol=30|lay=12|sen=89|ext=1
+r =  819.9999999999999
+vol=30|lay=12|sen=90|ext=1
+r =  820.0000000000001
+vol=30|lay=12|sen=91|ext=1
+r =  820.0000000000001
+vol=30|lay=12|sen=92|ext=1
+r =  820.0
+vol=30|lay=12|sen=93|ext=1
+r =  820.0
+vol=30|lay=12|sen=94|ext=1
+r =  820.0
+vol=30|lay=12|sen=95|ext=1
+r =  820.0
+vol=30|lay=12|sen=96|ext=1
+r =  990.0
+vol=30|lay=12|sen=97|ext=2
+r =  990.0
+vol=30|lay=12|sen=98|ext=2
+r =  990.0
+vol=30|lay=12|sen=99|ext=2
+r =  990.0
+vol=30|lay=12|sen=100|ext=2
+r =  989.9999999999999
+vol=30|lay=12|sen=101|ext=2
+r =  989.9999999999999
+vol=30|lay=12|sen=102|ext=2
+r =  990.0
+vol=30|lay=12|sen=103|ext=2
+r =  990.0
+vol=30|lay=12|sen=104|ext=2
+r =  990.0
+vol=30|lay=12|sen=105|ext=2
+r =  990.0
+vol=30|lay=12|sen=106|ext=2
+r =  990.0000000000001
+vol=30|lay=12|sen=107|ext=2
+r =  990.0000000000001
+vol=30|lay=12|sen=108|ext=2
+r =  989.9999999999999
+vol=30|lay=12|sen=109|ext=2
+r =  989.9999999999999
+vol=30|lay=12|sen=110|ext=2
+r =  990.0
+vol=30|lay=12|sen=111|ext=2
+r =  990.0
+vol=30|lay=12|sen=112|ext=2
+r =  989.9999999999999
+vol=30|lay=12|sen=113|ext=2
+r =  989.9999999999999
+vol=30|lay=12|sen=114|ext=2
+r =  989.9999999999999
+vol=30|lay=12|sen=115|ext=2
+r =  989.9999999999999
+vol=30|lay=12|sen=116|ext=2
+r =  990.0
+vol=30|lay=12|sen=117|ext=2
+r =  990.0
+vol=30|lay=12|sen=118|ext=2
+r =  990.0000000000001
+vol=30|lay=12|sen=119|ext=2
+r =  990.0000000000001
+vol=30|lay=12|sen=120|ext=2
+r =  989.9999999999999
+vol=30|lay=12|sen=121|ext=2
+r =  989.9999999999999
+vol=30|lay=12|sen=122|ext=2
+r =  990.0000000000001
+vol=30|lay=12|sen=123|ext=2
+r =  990.0000000000001
+vol=30|lay=12|sen=124|ext=2
+r =  990.0
+vol=30|lay=12|sen=125|ext=2
+r =  990.0
+vol=30|lay=12|sen=126|ext=2
+r =  989.9999999999999
+vol=30|lay=12|sen=127|ext=2
+r =  989.9999999999999
+vol=30|lay=12|sen=128|ext=2
+r =  990.0000000000001
+vol=30|lay=12|sen=129|ext=2
+r =  990.0000000000001
+vol=30|lay=12|sen=130|ext=2
+r =  990.0
+vol=30|lay=12|sen=131|ext=2
+r =  990.0
+vol=30|lay=12|sen=132|ext=2
+r =  990.0000000000001
+vol=30|lay=12|sen=133|ext=2
+r =  990.0000000000001
+vol=30|lay=12|sen=134|ext=2
+r =  990.0000000000001
+vol=30|lay=12|sen=135|ext=2
+r =  990.0000000000001
+vol=30|lay=12|sen=136|ext=2
+r =  990.0000000000001
+vol=30|lay=12|sen=137|ext=2
+r =  990.0000000000001
+vol=30|lay=12|sen=138|ext=2
+r =  990.0
+vol=30|lay=12|sen=139|ext=2
+r =  990.0
+vol=30|lay=12|sen=140|ext=2
+r =  989.9999999999999
+vol=30|lay=12|sen=141|ext=2
+r =  989.9999999999999
+vol=30|lay=12|sen=142|ext=2
+r =  990.0
+vol=30|lay=12|sen=143|ext=2
+r =  990.0
+vol=30|lay=12|sen=144|ext=2
+r =  989.9999999999999
+vol=30|lay=12|sen=145|ext=2
+r =  989.9999999999999
+vol=30|lay=12|sen=146|ext=2
+r =  990.0
+vol=30|lay=12|sen=147|ext=2
+r =  990.0
+vol=30|lay=12|sen=148|ext=2
+r =  989.9999999999999
+vol=30|lay=12|sen=149|ext=2
+r =  989.9999999999999
+vol=30|lay=12|sen=150|ext=2
+r =  990.0000000000001
+vol=30|lay=12|sen=151|ext=2
+r =  990.0000000000001
+vol=30|lay=12|sen=152|ext=2
+r =  990.0
+vol=30|lay=12|sen=153|ext=2
+r =  990.0
+vol=30|lay=12|sen=154|ext=2
+r =  990.0
+vol=30|lay=12|sen=155|ext=2
+r =  990.0
+vol=30|lay=12|sen=156|ext=2
+r =  990.0
+vol=30|lay=12|sen=157|ext=2
+r =  990.0
+vol=30|lay=12|sen=158|ext=2
+r =  990.0000000000001
+vol=30|lay=12|sen=159|ext=2
+r =  990.0000000000001
+vol=30|lay=12|sen=160|ext=2
+r =  990.0
+vol=30|lay=12|sen=161|ext=2
+r =  990.0
+vol=30|lay=12|sen=162|ext=2
+r =  990.0
+vol=30|lay=12|sen=163|ext=2
+r =  990.0
+vol=30|lay=12|sen=164|ext=2
+r =  990.0
+vol=30|lay=12|sen=165|ext=2
+r =  990.0
+vol=30|lay=12|sen=166|ext=2
+r =  990.0000000000001
+vol=30|lay=12|sen=167|ext=2
+r =  990.0000000000001
+vol=30|lay=12|sen=168|ext=2
+r =  990.0
+vol=30|lay=12|sen=169|ext=2
+r =  990.0
+vol=30|lay=12|sen=170|ext=2
+r =  990.0
+vol=30|lay=12|sen=171|ext=2
+r =  990.0
+vol=30|lay=12|sen=172|ext=2
+r =  990.0
+vol=30|lay=12|sen=173|ext=2
+r =  990.0
+vol=30|lay=12|sen=174|ext=2
+r =  989.9999999999999
+vol=30|lay=12|sen=175|ext=2
+r =  989.9999999999999
+vol=30|lay=12|sen=176|ext=2
+r =  990.0000000000001
+vol=30|lay=12|sen=177|ext=2
+r =  990.0000000000001
+vol=30|lay=12|sen=178|ext=2
+r =  990.0
+vol=30|lay=12|sen=179|ext=2
+r =  990.0
+vol=30|lay=12|sen=180|ext=2
+r =  990.0
+vol=30|lay=12|sen=181|ext=2
+r =  990.0
+vol=30|lay=12|sen=182|ext=2
+r =  990.0
+vol=30|lay=12|sen=183|ext=2
+r =  990.0
+vol=30|lay=12|sen=184|ext=2
+r =  990.0
+vol=30|lay=12|sen=185|ext=2
+r =  990.0
+vol=30|lay=12|sen=186|ext=2
+r =  990.0
+vol=30|lay=12|sen=187|ext=2
+r =  990.0
+vol=30|lay=12|sen=188|ext=2
+r =  990.0
+vol=30|lay=12|sen=189|ext=2
+r =  990.0
+vol=30|lay=12|sen=190|ext=2
+r =  990.0
+vol=30|lay=12|sen=191|ext=2
+r =  990.0
+vol=30|lay=12|sen=192|ext=2
+FPE masks:
+- Core/include/Acts/TrackFitting/detail/GsfComponentMerging.hpp:88: FLTUND: 1
+- Core/include/Acts/TrackFitting/detail/GsfComponentMerging.hpp:198: FLTUND: 1
+- Core/src/Vertexing/AdaptiveMultiVertexFinder.cpp:474: FLTUND: 1
+- Fatras/include/ActsFatras/Physics/ElectroMagnetic/BetheHeitler.hpp:63: FLTUND: 1
+- Fatras/include/ActsFatras/Kernel/detail/SimulationActor.hpp:182: FLTUND: 1
